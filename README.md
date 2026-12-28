@@ -27,6 +27,9 @@
 
 所有课程文件均位于 `courses/` 目录下，下方可直接跳转（资料数为 `0` 表示暂缺，欢迎投稿补全）：
 
+<details>
+<summary><b>展开：</b></summary>
+   
 <!-- COURSE_INDEX:START -->
 | 课程名 | 资料数 | 入口 |
 | :--- | :---: | :--- |
@@ -39,7 +42,7 @@
 | 工程制图(1) | 0 | [查看目录](courses/%E5%B7%A5%E7%A8%8B%E5%88%B6%E5%9B%BE%281%29) |
 | 工程制图(2) | 0 | [查看目录](courses/%E5%B7%A5%E7%A8%8B%E5%88%B6%E5%9B%BE%282%29) |
 | 工程力学C | 0 | [查看目录](courses/%E5%B7%A5%E7%A8%8B%E5%8A%9B%E5%AD%A6C) |
-| 工程学导论(1组) | 0 | [查看目录](courses/%E5%B7%A5%E7%A8%8B%E5%AD%A6%E5%AF%BC%E8%AE%BA%281%E7%BB%84%29) |
+| 工程学导论 | 0 | [查看目录](courses/%E5%B7%A5%E7%A8%8B%E5%AD%A6%E5%AF%BC%E8%AE%BA%281%E7%BB%84%29) |
 | 数字电子技术 | 0 | [查看目录](courses/%E6%95%B0%E5%AD%97%E7%94%B5%E5%AD%90%E6%8A%80%E6%9C%AF) |
 | 普通化学B | 0 | [查看目录](courses/%E6%99%AE%E9%80%9A%E5%8C%96%E5%AD%A6B) |
 | 普通化学实验 | 0 | [查看目录](courses/%E6%99%AE%E9%80%9A%E5%8C%96%E5%AD%A6%E5%AE%9E%E9%AA%8C) |
@@ -49,6 +52,8 @@
 | 高等数学A(1) | 0 | [查看目录](courses/%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6A%281%29) |
 | 高等数学A(2) | 0 | [查看目录](courses/%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6A%282%29) |
 <!-- COURSE_INDEX:END -->
+
+</details>
 
 ## 如何投稿
 

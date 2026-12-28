@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 1,
+  "id": "openxam-usst",
+  "name": "OpenXam-USST 上理复习资料库",
+  "shortName": "OpenXam-USST",
+  "description": "上海理工大学开源课程试卷、课件与复习资料社区仓库",
+  "school": "上海理工大学",
+  "homepage": "https://github.com/extrisha/OpenXam-USST",
+  "webUrl": "https://openxam.sawayaka516.top",
+  "contributeUrl": "https://github.com/extrisha/OpenXam-USST/issues/new?template=submit_material.yml",
+  "takedownUrl": "https://github.com/extrisha/OpenXam-USST/issues/new?template=copyright_takedown.yml",
+  "indexMirrors": [
+    "https://openxam.sawayaka516.top/index.json",
+    "https://raw.githubusercontent.com/extrisha/OpenXam-USST/index/index.json",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/extrisha/OpenXam-USST/index/index.json"
+  ],
+  "fileBaseUrls": [
+    "https://openxam.sawayaka516.top/files/",
+    "https://raw.githubusercontent.com/extrisha/OpenXam-USST/main/courses/",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/extrisha/OpenXam-USST/main/courses/"
+  ],
+  "maxRepoFileBytes": 15728640,
+  "allowedCategories": [
+    "公共基础",
+    "光电信息与计算机工程学院",
+    "能源与动力工程学院",
+    "管理学院",
+    "机械工程学院",
+    "材料与化学学院",
+    "环境与建筑学院",
+    "健康科学与工程学院",
+    "理学院",
+    "外语学院",
+    "马克思主义学院",
+    "体育教学部",
+    "中英国际学院",
+    "中德国际学院",
+    "卓越工程师学院",
+    "创新创业学院",
+    "出版学院"
+  ],
+  "colleges": [
+    "光电信息与计算机工程学院",
+    "能源与动力工程学院",
+    "管理学院",
+    "机械工程学院",
+    "材料与化学学院",
+    "环境与建筑学院",
+    "健康科学与工程学院",
+    "理学院",
+    "外语学院",
+    "马克思主义学院",
+    "体育教学部",
+    "中英国际学院",
+    "中德国际学院",
+    "卓越工程师学院",
+    "创新创业学院",
+    "出版学院"
+  ],
+  "licenses": {
+    "code": "MIT",
+    "originalContent": "CC-BY-NC-SA-4.0",
+    "communityArchive": "all-rights-reserved-by-author"
+  }
+}

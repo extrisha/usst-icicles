@@ -1,0 +1,34 @@
+name: 版权或隐私撤稿申请（Notice & Takedown）
+description: 若您是权利人或当事人，发现仓库中存在侵权或含个人隐私的文件，请提交此表单，我们将在 24~48 小时内无条件移除
+title: "[撤稿申请] <涉及课程或文件名>"
+labels: ["takedown"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        我们高度尊重原创作者著作权与个人隐私。请提供涉及的文件路径或链接，维护者核实后将在 **24~48 小时内** 移除对应文件并清理历史记录。
+  - type: dropdown
+    id: reason
+    attributes:
+      label: 撤稿原因
+      options:
+        - 著作权人要求下架（未经授权转载/收录）
+        - 包含个人隐私信息（姓名、学号、联系方式、批改记录等）
+        - 包含不宜公开的保密考卷或内部教学资料
+        - 其他合规问题
+    validations:
+      required: true
+  - type: textarea
+    id: target_files
+    attributes:
+      label: 涉及的文件路径或 URL
+      placeholder: 例如：courses/公共基础/高等数学A1/试卷/xxx.pdf 或对应 Release 下载链接
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: 补充说明与权利/身份说明
+      description: 请简述情况；如不方便公开联系方式，可在此注明由维护者私下联系的方式。
+    validations:
+      required: true

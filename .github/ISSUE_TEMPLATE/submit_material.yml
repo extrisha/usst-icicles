@@ -1,0 +1,97 @@
+name: 投稿复习资料
+description: 不会 Git 也没关系，通过表单提交课程试卷、课件、速查表或复习攻略
+title: "[投稿] <课程名> - <资料简述>"
+labels: ["contribution"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        感谢分享！请尽量填写完整课程信息，方便维护者核验并归档到对应课程目录（也能让理堂自动匹配到课表）。
+  - type: dropdown
+    id: category
+    attributes:
+      label: 所属分类 / 开课学院
+      options:
+        - 公共基础
+        - 光电信息与计算机工程学院
+        - 能源与动力工程学院
+        - 管理学院
+        - 机械工程学院
+        - 材料与化学学院
+        - 环境与建筑学院
+        - 健康科学与工程学院
+        - 理学院
+        - 外语学院
+        - 马克思主义学院
+        - 体育教学部
+        - 中英国际学院
+        - 中德国际学院
+        - 卓越工程师学院
+        - 创新创业学院
+        - 出版学院
+    validations:
+      required: true
+  - type: input
+    id: course_name
+    attributes:
+      label: 课程名称
+      placeholder: 例如：高等数学A(1) / 数据结构
+    validations:
+      required: true
+  - type: input
+    id: course_code
+    attributes:
+      label: 教务课程号（可选，强烈推荐填写）
+      placeholder: 例如：08001010（填了可以让理堂自动精准匹配本学期课表）
+    validations:
+      required: false
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 资料类型
+      options:
+        - 试卷（往年真题 / 回忆版 / 样卷）
+        - 课件（课程重点 PPT / 讲义）
+        - 资料（考前速查 / 公式表 / 笔记 / 答案解析）
+        - 课程攻略（考试形式 / 题型分值 / 复习建议）
+    validations:
+      required: true
+  - type: input
+    id: term
+    attributes:
+      label: 对应学年学期（可选）
+      placeholder: 例如：2025秋 / 2024春
+    validations:
+      required: false
+  - type: textarea
+    id: content
+    attributes:
+      label: 资料附件、网盘链接或直接粘贴文字内容
+      description: 可直接把 PDF/图片/压缩包拖到下方文本框上传，或贴出分享链接 / Markdown 笔记正文。
+    validations:
+      required: true
+  - type: input
+    id: contributor
+    attributes:
+      label: 署名（可选）
+      placeholder: 留空则记为「匿名同学」，也可填昵称或 GitHub ID
+    validations:
+      required: false
+  - type: dropdown
+    id: origin
+    attributes:
+      label: 资料来源属性
+      options:
+        - 本人原创整理（同意按 CC BY-NC-SA 4.0 协议非商业共享）
+        - 历届同学公开流传（版权归原作者所有，仅作非营利学习交流存档）
+    validations:
+      required: true
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: 合规与隐私确认
+      options:
+        - label: 确认不包含整本出版教材扫描版，不包含保密或未考完的官方试卷
+          required: true
+        - label: 确认文件不含未打码的个人隐私信息（姓名、学号、联系方式等）
+          required: true

@@ -29,12 +29,19 @@ DIST_DIR = ROOT / "dist"
 README_PATH = ROOT / "README.md"
 
 COURSE_ID_RE = re.compile(r"^[a-z0-9][a-z0-9-]{1,63}$")
-TERM_RE = re.compile(r"(20\d{2}\s*[春夏秋冬]|20\d{2}-20\d{2}-[12])")
+TERM_ACADEMIC_RE = re.compile(r"(20\d{2})\s*[-_]\s*(20\d{2})\s*[-_]\s*([123])")
+TERM_SEASON_RE = re.compile(r"(20\d{2})\s*[-_\s]?\s*([春夏秋冬])")
 
 KIND_DIR_MAP: dict[str, str] = {
     "试卷": "paper",
     "课件": "slides",
     "资料": "material",
+}
+
+KIND_ORDER: dict[str, int] = {
+    "paper": 0,
+    "slides": 1,
+    "material": 2,
 }
 
 ALLOWED_KINDS = set(KIND_DIR_MAP.values())
@@ -101,7 +108,7 @@ EXT_TYPE_MAP: dict[str, str] = {
     ".json": "text",
 }
 
-AUTO_TAG_KEYWORDS = ("期中", "期末", "补考", "重修", "回忆版", "含答案", "答案", "样卷", "速查", "公式", "笔记")
+AUTO_TAG_KEYWORDS = ("期中", "期末", "补考", "重修", "模拟", "回忆版", "含答案", "答案", "样卷", "速查", "公式", "笔记")
 
 README_START = "<!-- COURSE_INDEX:START -->"
 README_END = "<!-- COURSE_INDEX:END -->"
@@ -139,11 +146,40 @@ def infer_file_type(path: Path) -> str:
     return EXT_TYPE_MAP.get(path.suffix.lower(), "other")
 
 
-def infer_term_and_tags(stem: str) -> tuple[str | None, list[str]]:
-    term_match = TERM_RE.search(stem)
-    term = term_match.group(1).replace(" ", "") if term_match else None
-    tags = [kw for kw in AUTO_TAG_KEYWORDS if kw in stem]
+def extract_term(text: str) -> str | None:
+    m_acad = TERM_ACADEMIC_RE.search(text)
+    if m_acad:
+        return f"{m_acad.group(1)}-{m_acad.group(2)}-{m_acad.group(3)}"
+    m_season = TERM_SEASON_RE.search(text)
+    if m_season:
+        return f"{m_season.group(1)}{m_season.group(2)}"
+    return None
+
+
+def infer_term_and_tags(stem: str, group_path: str | None = None) -> tuple[str | None, list[str]]:
+    # 优先从文件名提取学期；文件名未标注时，自动从父子目录名（如 2024秋-张老师）继承
+    term = extract_term(stem)
+    if not term and group_path:
+        term = extract_term(group_path)
+    tag_source = f"{group_path}/{stem}" if group_path else stem
+    tags = [kw for kw in AUTO_TAG_KEYWORDS if kw in tag_source]
+    if "含答案" in tags and "答案" in tags:
+        tags.remove("答案")
     return term, tags
+
+
+def term_sort_key(term: str | None) -> tuple[int, int]:
+    """返回越大越新的排序键（无学期返回 (0, 0) 排在有学期条目之后）。"""
+    if not term:
+        return (0, 0)
+    m_acad = TERM_ACADEMIC_RE.search(term)
+    if m_acad:
+        return (int(m_acad.group(1)), int(m_acad.group(3)))
+    m_season = TERM_SEASON_RE.search(term)
+    if m_season:
+        season_rank = {"春": 1, "夏": 2, "秋": 3, "冬": 4}.get(m_season.group(2), 0)
+        return (int(m_season.group(1)), season_rank)
+    return (0, 0)
 
 
 def validate_https_url(url: str) -> bool:
@@ -255,7 +291,6 @@ def build_index() -> tuple[dict[str, Any] | None, list[Path], list[str]]:
                 continue
 
             aliases = ensure_str_list(meta.get("aliases"), "aliases", ctx, errors)
-            course_codes = ensure_str_list(meta.get("courseCodes"), "courseCodes", ctx, errors)
             tags = ensure_str_list(meta.get("tags"), "tags", ctx, errors)
 
             college = str(meta.get("college") or "").strip()
@@ -328,13 +363,16 @@ def build_index() -> tuple[dict[str, Any] | None, list[Path], list[str]]:
 
                     rel_in_course = file_path.relative_to(course_dir).as_posix()
                     rel_in_courses = file_path.relative_to(COURSES_DIR).as_posix()
+                    rel_group = file_path.relative_to(child).parent.as_posix()
+                    inferred_group = None if rel_group in ("", ".") else rel_group
                     override = file_meta_map.get(rel_in_course, {})
 
                     res_type = infer_file_type(file_path)
-                    auto_term, auto_tags = infer_term_and_tags(file_path.stem)
+                    auto_term, auto_tags = infer_term_and_tags(file_path.stem, inferred_group)
 
                     title = str(override.get("title") or file_path.stem).strip()
                     term = str(override.get("term") or auto_term or "").strip() or None
+                    group = str(override.get("group") or inferred_group or "").strip() or None
                     contributor = str(override.get("contributor") or "").strip() or None
                     res_summary = str(override.get("summary") or "").strip() or None
 
@@ -369,6 +407,8 @@ def build_index() -> tuple[dict[str, Any] | None, list[Path], list[str]]:
                     }
                     if term:
                         res_item["term"] = term
+                    if group:
+                        res_item["group"] = group
                     if contributor:
                         res_item["contributor"] = contributor
                     if merged_tags:
@@ -432,6 +472,8 @@ def build_index() -> tuple[dict[str, Any] | None, list[Path], list[str]]:
                             entry["sha256"] = ext_item["sha256"].strip().lower()
                         if isinstance(ext_item.get("term"), str) and ext_item["term"].strip():
                             entry["term"] = ext_item["term"].strip()
+                        if isinstance(ext_item.get("group"), str) and ext_item["group"].strip():
+                            entry["group"] = ext_item["group"].strip()
                         if isinstance(ext_item.get("contributor"), str) and ext_item["contributor"].strip():
                             entry["contributor"] = ext_item["contributor"].strip()
                         etags = ensure_str_list(ext_item.get("tags"), "tags", ectx, errors)
@@ -441,6 +483,16 @@ def build_index() -> tuple[dict[str, Any] | None, list[Path], list[str]]:
                             entry["summary"] = ext_item["summary"].strip()
                         resources.append(entry)
 
+            resources.sort(
+                key=lambda r: (
+                    KIND_ORDER.get(r["kind"], 99),
+                    -term_sort_key(r.get("term"))[0],
+                    -term_sort_key(r.get("term"))[1],
+                    r.get("group") or "",
+                    r.get("path") or r.get("url") or r["id"],
+                )
+            )
+
             used_categories.add(category)
             course_obj: dict[str, Any] = {
                 "id": course_id,
@@ -448,7 +500,6 @@ def build_index() -> tuple[dict[str, Any] | None, list[Path], list[str]]:
                 "category": category,
                 "dirPath": course_rel,
                 "aliases": aliases,
-                "courseCodes": course_codes,
                 "tags": tags,
                 "resourceCount": len(resources),
                 "updatedAt": latest_updated,
@@ -539,17 +590,16 @@ def update_readme(index_doc: dict[str, Any]) -> bool:
 
     lines = [
         README_START,
-        "| 分类 | 课程名 | 课程号 | 资料数 | 入口 |",
-        "| :--- | :--- | :--- | :---: | :--- |",
+        "| 分类 | 课程名 | 资料数 | 入口 |",
+        "| :--- | :--- | :---: | :--- |",
     ]
     for c in index_doc["courses"]:
-        codes = " ".join(f"`{code}`" for code in c["courseCodes"]) if c["courseCodes"] else "-"
         encoded_path = quote(f"courses/{c['dirPath']}", safe="/")
         lines.append(
-            f"| {c['category']} | {c['name']} | {codes} | {c['resourceCount']} | [查看目录]({encoded_path}) |"
+            f"| {c['category']} | {c['name']} | {c['resourceCount']} | [查看目录]({encoded_path}) |"
         )
     if not index_doc["courses"]:
-        lines.append("| - | 暂无已收录课程，欢迎投稿 | - | 0 | - |")
+        lines.append("| - | 暂无已收录课程，欢迎投稿 | 0 | - |")
     lines.append(README_END)
 
     pattern = re.compile(

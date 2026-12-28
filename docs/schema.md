@@ -11,9 +11,8 @@
 | 字段 | 类型 | 必填 | 说明 |
 | :--- | :--- | :---: | :--- |
 | `id` | `string` | 是 | 全局唯一 slug，匹配 `^[a-z0-9][a-z0-9-]{1,63}$`，用于插件收藏与稳定定位 |
-| `name` | `string` | 是 | 标准课程名（建议与教务系统一致，如 `高等数学A(1)`） |
-| `aliases` | `string[]` | 否 | 常见别名/简称（如 `["高数上", "高等数学A1"]`），用于搜索与模糊匹配课表 |
-| `courseCodes` | `string[]` | 否 | 教务课程号列表，用于与理堂 `data:courses` 中的 `courseCode` 精确匹配 |
+| `name` | `string` | 是 | 标准课程名（建议与教务系统一致，如 `概率论与数理统计B`） |
+| `aliases` | `string[]` | 否 | 常见别名/简称（如 `["概率统计B", "概率B"]`），用于搜索与和理堂课表归一化匹配 |
 | `college` | `string` | 否 | 教务开课学院（须在 `repo.json` 的 `colleges` 中）；当目录本身就在学院分类下时自动推断 |
 | `tags` | `string[]` | 否 | 课程标签（如 `["大一必修", "公共数学"]`） |
 | `examFormat` | `string` | 否 | 考试形式摘要（如 `闭卷`、`半开卷（限一页A4）`、`开卷`） |
@@ -48,30 +47,32 @@
   "categories": ["公共基础"],
   "courses": [
     {
-      "id": "math-calculus-a1",
-      "name": "高等数学A(1)",
+      "id": "math-probability-b",
+      "name": "概率论与数理统计B",
       "category": "公共基础",
       "college": "理学院",
-      "dirPath": "公共基础/高等数学A1",
-      "aliases": ["高数上", "高等数学上", "高等数学A1"],
-      "courseCodes": ["08001010"],
-      "tags": ["大一必修", "公共数学"],
+      "dirPath": "公共基础/概率论与数理统计B",
+      "aliases": ["概率统计B", "概率B", "概率论B", "概率论与数理统计"],
+      "tags": ["公共必修", "公共数学"],
       "examFormat": "闭卷",
-      "readmePath": "公共基础/高等数学A1/README.md",
-      "resourceCount": 1,
-      "updatedAt": "2026-12-27T16:00:00Z",
+      "readmePath": "公共基础/概率论与数理统计B/README.md",
+      "resourceCount": 10,
+      "updatedAt": "2026-12-28T04:40:00Z",
       "resources": [
         {
-          "id": "math-calculus-a1/资料/期末公式速查示例.md",
-          "title": "期末公式速查示例",
-          "kind": "material",
-          "type": "markdown",
-          "path": "公共基础/高等数学A1/资料/期末公式速查示例.md",
-          "size": 1234,
+          "id": "math-probability-b/试卷/2026秋-模拟题/01.pdf",
+          "title": "01",
+          "kind": "paper",
+          "type": "pdf",
+          "path": "公共基础/概率论与数理统计B/试卷/2026秋-模拟题/01.pdf",
+          "size": 239008,
           "sha256": "...",
-          "origin": "original",
-          "license": "CC-BY-NC-SA-4.0",
-          "updatedAt": "2026-12-27T16:00:00Z"
+          "term": "2026秋",
+          "group": "2026秋-模拟题",
+          "tags": ["模拟"],
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T04:40:00Z"
         }
       ]
     }
@@ -81,6 +82,10 @@
 
 ### 字段约定
 - **目录与 `kind` 映射**：`试卷/` → `paper`、`课件/` → `slides`、`资料/` → `material`。
+- **学期继承与套系分组（`term` / `group`）**：
+  - 课程目录本身**不带年份学期**，年份学期下沉到文件名（如 `2024秋-期末-回忆版.pdf`）或下级子目录（如 `课件/2024秋-张老师/01-极限.pdf`）。
+  - 构建脚本会自动识别 `2024秋`、`2024-秋`、`2024-2025-1` 等写法并归一化；当文件位于 `试卷/`、`课件/`、`资料/` 下的子目录时，会自动输出 `group`（如 `"2024秋-张老师"`）并从子目录名继承 `term` 与标签。
+  - 同一课程内的 `resources` 按「`paper` → `slides` → `material`」以及「最新学期优先」自动排序。
 - **下载地址拼接**：
   - 仓内资源含相对字段 `path`，客户端按 `repo.fileBaseUrls` 顺序做 URL 编码拼接并自动故障回退。
   - 外部/Release 资源直接含完整 HTTPS `url`。

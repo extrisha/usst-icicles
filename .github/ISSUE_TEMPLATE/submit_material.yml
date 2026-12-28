@@ -35,16 +35,9 @@ body:
     id: course_name
     attributes:
       label: 课程名称
-      placeholder: 例如：高等数学A(1) / 数据结构
+      placeholder: 例如：概率论与数理统计B / 数据结构
     validations:
       required: true
-  - type: input
-    id: course_code
-    attributes:
-      label: 教务课程号（可选，强烈推荐填写）
-      placeholder: 例如：08001010（填了可以让理堂自动精准匹配本学期课表）
-    validations:
-      required: false
   - type: dropdown
     id: kind
     attributes:

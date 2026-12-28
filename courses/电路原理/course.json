@@ -3,5 +3,10 @@
   "aliases": [
     "电路",
     "电路分析"
-  ]
+  ],
+  "fileMeta": {
+    "资料/电路原理练习册.pdf": {
+      "contributor": "@extrisha"
+    }
+  }
 }

@@ -22,10 +22,16 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Install site dependencies
+        run: pip install -r requirements-site.txt
+
       - name: Build dist/index.json, contributors.svg and static files
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/build_index.py
+
+      - name: Build Zensical documentation site into dist/
+        run: python scripts/build_site.py
 
       - name: Publish index.json mirror to `index` branch
         run: |

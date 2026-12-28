@@ -425,7 +425,7 @@ def build_index() -> tuple[dict[str, Any] | None, list[Path], list[str]]:
     if repo is None:
         return None, copied_files, errors
 
-    max_file_bytes = int(repo.get("maxRepoFileBytes") or 15 * 1024 * 1024)
+    max_file_bytes = int(repo.get("maxRepoFileBytes") or 24 * 1024 * 1024)
 
     rules_cfg = repo.get("rules") if isinstance(repo.get("rules"), dict) else {}
     required_subdirs = ensure_str_list(

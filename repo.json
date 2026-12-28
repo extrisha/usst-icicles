@@ -19,7 +19,7 @@
     "https://raw.githubusercontent.com/extrisha/usst-icicles/main/courses/",
     "https://gh-proxy.com/https://raw.githubusercontent.com/extrisha/usst-icicles/main/courses/"
   ],
-  "maxRepoFileBytes": 15728640,
+  "maxRepoFileBytes": 25165824,
   "rules": {
     "courseLayout": "courses/<课程名>/(试卷|课件|资料)",
     "requiredCourseSubdirs": ["试卷", "课件", "资料"],

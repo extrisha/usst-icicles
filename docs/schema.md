@@ -14,7 +14,7 @@
 | `aliases` | `string[]` | 否 | 常见简称/别名（如 `["概率B", "概率统计B"]`），用于搜索及与理堂课表归一化匹配 |
 | `id` | `string` | 否 | 可选自定义稳定 ID；省略时默认直接使用课程目录名 |
 | `fileMeta` | `object` | 否 | 按课程内相对路径覆盖元数据，**支持目录前缀级配置与单文件级覆盖**（如 `"试卷/2026秋-期末-模拟": { "contributor": "@handle" }` 自动作用于该目录下全部文件） |
-| `externalResources` | `array` | 否 | 登记超大文件（>15 MB 的 GitHub Releases 资产）或合规外部链接 |
+| `externalResources` | `array` | 否 | 登记超大文件（>24 MB 的 GitHub Releases 资产）或合规外部链接 |
 
 最小合法示例：
 ```json

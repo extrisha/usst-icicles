@@ -5,9 +5,6 @@
 感谢 QSCTech/zju-icicles 提供的仓库构建思路！为他们点个星吧！
 ```
 
-> 上海理工大学（USST）开源课程复习资料与真题仓库，同时作为「理堂」扩展模块的默认资料源。  
-> 在线索引：`https://icicles.sawayaka516.top/index.json`
-
 ## 警告
 
 > 引用自 [QSCTech/zju-icicles](https://github.com/QSCTech/zju-icicles)

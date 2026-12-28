@@ -23,6 +23,33 @@
 
 ❓ 如果你认为本仓库的一些文件侵犯了您的权益，请点击 [**提交版权或隐私撤稿申请**](https://github.com/extrisha/usst-icicles/issues/new?template=copyright_takedown.yml)，我们将在核实后 **24~48 小时内** 从仓库中彻底清除
 
+## 课程目录
+
+所有课程文件均位于 `courses/` 目录下，下方可直接跳转（资料数为 `0` 表示暂缺，欢迎投稿补全）：
+
+<!-- COURSE_INDEX:START -->
+| 课程名 | 资料数 | 入口 |
+| :--- | :---: | :--- |
+| 大学物理A(2) | 11 | [查看目录](courses/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86A%282%29) |
+| 概率论与数理统计B | 10 | [查看目录](courses/%E6%A6%82%E7%8E%87%E8%AE%BA%E4%B8%8E%E6%95%B0%E7%90%86%E7%BB%9F%E8%AE%A1B) |
+| 电工与电子学 | 10 | [查看目录](courses/%E7%94%B5%E5%B7%A5%E4%B8%8E%E7%94%B5%E5%AD%90%E5%AD%A6) |
+| 人体生理学 | 0 | [查看目录](courses/%E4%BA%BA%E4%BD%93%E7%94%9F%E7%90%86%E5%AD%A6) |
+| 人体解剖学 | 0 | [查看目录](courses/%E4%BA%BA%E4%BD%93%E8%A7%A3%E5%89%96%E5%AD%A6) |
+| 大学物理A(1) | 0 | [查看目录](courses/%E5%A4%A7%E5%AD%A6%E7%89%A9%E7%90%86A%281%29) |
+| 工程制图(1) | 0 | [查看目录](courses/%E5%B7%A5%E7%A8%8B%E5%88%B6%E5%9B%BE%281%29) |
+| 工程制图(2) | 0 | [查看目录](courses/%E5%B7%A5%E7%A8%8B%E5%88%B6%E5%9B%BE%282%29) |
+| 工程力学C | 0 | [查看目录](courses/%E5%B7%A5%E7%A8%8B%E5%8A%9B%E5%AD%A6C) |
+| 工程学导论(1组) | 0 | [查看目录](courses/%E5%B7%A5%E7%A8%8B%E5%AD%A6%E5%AF%BC%E8%AE%BA%281%E7%BB%84%29) |
+| 数字电子技术 | 0 | [查看目录](courses/%E6%95%B0%E5%AD%97%E7%94%B5%E5%AD%90%E6%8A%80%E6%9C%AF) |
+| 普通化学B | 0 | [查看目录](courses/%E6%99%AE%E9%80%9A%E5%8C%96%E5%AD%A6B) |
+| 普通化学实验 | 0 | [查看目录](courses/%E6%99%AE%E9%80%9A%E5%8C%96%E5%AD%A6%E5%AE%9E%E9%AA%8C) |
+| 模拟电子技术 | 0 | [查看目录](courses/%E6%A8%A1%E6%8B%9F%E7%94%B5%E5%AD%90%E6%8A%80%E6%9C%AF) |
+| 电路原理 | 0 | [查看目录](courses/%E7%94%B5%E8%B7%AF%E5%8E%9F%E7%90%86) |
+| 线性代数B | 0 | [查看目录](courses/%E7%BA%BF%E6%80%A7%E4%BB%A3%E6%95%B0B) |
+| 高等数学A(1) | 0 | [查看目录](courses/%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6A%281%29) |
+| 高等数学A(2) | 0 | [查看目录](courses/%E9%AB%98%E7%AD%89%E6%95%B0%E5%AD%A6A%282%29) |
+<!-- COURSE_INDEX:END -->
+
 ## 如何投稿
 
 选一种顺手的方式即可，**单文件上限 15 MB**（更大的合集请在表单里直接贴链接）：
@@ -76,7 +103,9 @@ courses/
 ## 致谢与贡献者
 
 <!-- CONTRIBUTORS:START -->
+感谢以下同学的无私分享（排名不分先后）：
 
+[@extrisha](https://github.com/extrisha)
 <!-- CONTRIBUTORS:END -->
 
 ## 许可协议

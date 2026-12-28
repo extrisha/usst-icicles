@@ -1,0 +1,1355 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-28T08:26:43Z",
+  "repo": {
+    "id": "usst-icicles",
+    "name": "usst-icicles 上理课程资料库",
+    "shortName": "usst-icicles",
+    "description": "上海理工大学开源课程试卷、课件与复习资料社区仓库",
+    "school": "上海理工大学",
+    "homepage": "https://github.com/extrisha/usst-icicles",
+    "webUrl": "https://icicles.sawayaka516.top",
+    "contributeUrl": "https://github.com/extrisha/usst-icicles/issues/new?template=submit_material.yml",
+    "takedownUrl": "https://github.com/extrisha/usst-icicles/issues/new?template=copyright_takedown.yml",
+    "indexMirrors": [
+      "https://icicles.sawayaka516.top/index.json",
+      "https://raw.githubusercontent.com/extrisha/usst-icicles/index/index.json",
+      "https://gh-proxy.com/https://raw.githubusercontent.com/extrisha/usst-icicles/index/index.json"
+    ],
+    "fileBaseUrls": [
+      "https://icicles.sawayaka516.top/files/",
+      "https://raw.githubusercontent.com/extrisha/usst-icicles/main/courses/",
+      "https://gh-proxy.com/https://raw.githubusercontent.com/extrisha/usst-icicles/main/courses/"
+    ],
+    "licenses": {
+      "code": "MIT",
+      "originalContent": "CC-BY-NC-SA-4.0",
+      "communityArchive": "all-rights-reserved-by-author"
+    }
+  },
+  "stats": {
+    "courseCount": 18,
+    "resourceCount": 60
+  },
+  "contributors": [
+    "@extrisha"
+  ],
+  "courses": [
+    {
+      "id": "工程力学C",
+      "name": "工程力学C",
+      "dirPath": "工程力学C",
+      "aliases": [
+        "工程力学 C",
+        "工程力学",
+        "工力C"
+      ],
+      "resourceCount": 28,
+      "updatedAt": "2026-12-28T16:16:56+08:00",
+      "resources": [
+        {
+          "id": "工程力学C/课件/2026秋-张克明/cllx_10.pdf",
+          "title": "cllx_10",
+          "kind": "slides",
+          "type": "pdf",
+          "path": "工程力学C/课件/2026秋-张克明/cllx_10.pdf",
+          "size": 1938665,
+          "sha256": "33957690a8315034ab0edd882ffc92c5b356f6d48e4d6bdc29122df970e91014",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T16:16:56+08:00",
+          "term": "2026秋",
+          "group": "2026秋-张克明",
+          "contributor": "@extrisha"
+        },
+        {
+          "id": "工程力学C/课件/2026秋-张克明/cllx_11.pdf",
+          "title": "cllx_11",
+          "kind": "slides",
+          "type": "pdf",
+          "path": "工程力学C/课件/2026秋-张克明/cllx_11.pdf",
+          "size": 1437480,
+          "sha256": "fb3c05e6d7750c2b17e728d6ceebd9a68875f8da892c21119f17ee75cfc58632",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T16:16:56+08:00",
+          "term": "2026秋",
+          "group": "2026秋-张克明",
+          "contributor": "@extrisha"
+        },
+        {
+          "id": "工程力学C/课件/2026秋-张克明/cllx_12.pdf",
+          "title": "cllx_12",
+          "kind": "slides",
+          "type": "pdf",
+          "path": "工程力学C/课件/2026秋-张克明/cllx_12.pdf",
+          "size": 738071,
+          "sha256": "28bd2b71f837ee5256af208ea37a618aa1e7989db2be64499722beeb4643bc3b",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T16:16:56+08:00",
+          "term": "2026秋",
+          "group": "2026秋-张克明",
+          "contributor": "@extrisha"
+        },
+        {
+          "id": "工程力学C/课件/2026秋-张克明/cllx_15.pdf",
+          "title": "cllx_15",
+          "kind": "slides",
+          "type": "pdf",
+          "path": "工程力学C/课件/2026秋-张克明/cllx_15.pdf",
+          "size": 931346,
+          "sha256": "fd3201dc3ce0e3f7a1874d955d9fdb645049129d45aee5b615e0a0a5eb735d71",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T16:16:56+08:00",
+          "term": "2026秋",
+          "group": "2026秋-张克明",
+          "contributor": "@extrisha"
+        },
+        {
+          "id": "工程力学C/课件/2026秋-张克明/cllx_7.pdf",
+          "title": "cllx_7",
+          "kind": "slides",
+          "type": "pdf",
+          "path": "工程力学C/课件/2026秋-张克明/cllx_7.pdf",
+          "size": 701087,
+          "sha256": "5478c74e0a4bce92f63e87cb315c8756e8cfd2c6a3cf9232cfdf0fb49368775e",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T16:16:56+08:00",
+          "term": "2026秋",
+          "group": "2026秋-张克明",
+          "contributor": "@extrisha"
+        },
+        {
+          "id": "工程力学C/课件/2026秋-张克明/cllx_8.pdf",
+          "title": "cllx_8",
+          "kind": "slides",
+          "type": "pdf",
+          "path": "工程力学C/课件/2026秋-张克明/cllx_8.pdf",
+          "size": 1627270,
+          "sha256": "69608ec759470ea5833b8d4a8edb4cb80fc185b4f5834f34b9012c325e9c8123",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T16:16:56+08:00",
+          "term": "2026秋",
+          "group": "2026秋-张克明",
+          "contributor": "@extrisha"
+        },
+        {
+          "id": "工程力学C/课件/2026秋-张克明/cllx_9.pdf",
+          "title": "cllx_9",
+          "kind": "slides",
+          "type": "pdf",
+          "path": "工程力学C/课件/2026秋-张克明/cllx_9.pdf",
+          "size": 1700332,
+          "sha256": "0980ce81106a1f94335ae4a9f32a8876fdad7e21608bdc4eea18c67cb8d72b61",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T16:16:56+08:00",
+          "term": "2026秋",
+          "group": "2026秋-张克明",
+          "contributor": "@extrisha"
+        },
+        {
+          "id": "工程力学C/课件/2026秋-张克明/jlx_1.pdf",
+          "title": "jlx_1",
+          "kind": "slides",
+          "type": "pdf",
+          "path": "工程力学C/课件/2026秋-张克明/jlx_1.pdf",
+          "size": 3123202,
+          "sha256": "98c1461f671fa21e60edbeccaf156268349e0b46d8798446d67b219d04cc04ec",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T16:16:56+08:00",
+          "term": "2026秋",
+          "group": "2026秋-张克明",
+          "contributor": "@extrisha"
+        },
+        {
+          "id": "工程力学C/课件/2026秋-张克明/jlx_2.pdf",
+          "title": "jlx_2",
+          "kind": "slides",
+          "type": "pdf",
+          "path": "工程力学C/课件/2026秋-张克明/jlx_2.pdf",
+          "size": 181652,
+          "sha256": "fa98c0f34494eee258fed38fac63bd16d21b025ae42897322d01bc8271829b50",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T16:16:56+08:00",
+          "term": "2026秋",
+          "group": "2026秋-张克明",
+          "contributor": "@extrisha"
+        },
+        {
+          "id": "工程力学C/课件/2026秋-张克明/jlx_3.pdf",
+          "title": "jlx_3",
+          "kind": "slides",
+          "type": "pdf",
+          "path": "工程力学C/课件/2026秋-张克明/jlx_3.pdf",
+          "size": 164985,
+          "sha256": "93640768ea8c5cc5543c7bd2a3106ba6ddfb05cbe072c0c9378129b94f83ff85",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T16:16:56+08:00",
+          "term": "2026秋",
+          "group": "2026秋-张克明",
+          "contributor": "@extrisha"
+        },
+        {
+          "id": "工程力学C/课件/2026秋-张克明/jlx_4.pdf",
+          "title": "jlx_4",
+          "kind": "slides",
+          "type": "pdf",
+          "path": "工程力学C/课件/2026秋-张克明/jlx_4.pdf",
+          "size": 209295,
+          "sha256": "8da1e41c35e3bc5abfd311e83fab91da4f11ff9929f5a5d09c80ab5ced9fc972",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T16:16:56+08:00",
+          "term": "2026秋",
+          "group": "2026秋-张克明",
+          "contributor": "@extrisha"
+        },
+        {
+          "id": "工程力学C/课件/2026秋-张克明/jlx_6.pdf",
+          "title": "jlx_6",
+          "kind": "slides",
+          "type": "pdf",
+          "path": "工程力学C/课件/2026秋-张克明/jlx_6.pdf",
+          "size": 276548,
+          "sha256": "83ec119831702dcefd0865b40ae83a1f92d5efed418523b84233811489a45e7a",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T16:16:56+08:00",
+          "term": "2026秋",
+          "group": "2026秋-张克明",
+          "contributor": "@extrisha"
+        },
+        {
+          "id": "工程力学C/资料/2026秋-作业答案/第10次作业.pdf",
+          "title": "第10次作业",
+          "kind": "material",
+          "type": "pdf",
+          "path": "工程力学C/资料/2026秋-作业答案/第10次作业.pdf",
+          "size": 370425,
+          "sha256": "e07d2deaa882f1a0713736ef09f5e7603e88030fc06b52c5205252c81b24a0a8",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T16:16:56+08:00",
+          "term": "2026秋",
+          "group": "2026秋-作业答案",
+          "contributor": "@extrisha",
+          "tags": [
+            "答案"
+          ]
+        },
+        {
+          "id": "工程力学C/资料/2026秋-作业答案/第11次作业.pdf",
+          "title": "第11次作业",
+          "kind": "material",
+          "type": "pdf",
+          "path": "工程力学C/资料/2026秋-作业答案/第11次作业.pdf",
+          "size": 475108,
+          "sha256": "09043428a1d9ded6ff8afd21a511ff26d89c81b463b0734ce3fa6ac776c657be",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T16:16:56+08:00",
+          "term": "2026秋",
+          "group": "2026秋-作业答案",
+          "contributor": "@extrisha",
+          "tags": [
+            "答案"
+          ]
+        },
+        {
+          "id": "工程力学C/资料/2026秋-作业答案/第12次作业.pdf",
+          "title": "第12次作业",
+          "kind": "material",
+          "type": "pdf",
+          "path": "工程力学C/资料/2026秋-作业答案/第12次作业.pdf",
+          "size": 165226,
+          "sha256": "eda9aa57b2fb411a8acaa0f58c7d17cb410b0727b9922e8cbab3a8090068be3e",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T16:16:56+08:00",
+          "term": "2026秋",
+          "group": "2026秋-作业答案",
+          "contributor": "@extrisha",
+          "tags": [
+            "答案"
+          ]
+        },
+        {
+          "id": "工程力学C/资料/2026秋-作业答案/第13次作业.pdf",
+          "title": "第13次作业",
+          "kind": "material",
+          "type": "pdf",
+          "path": "工程力学C/资料/2026秋-作业答案/第13次作业.pdf",
+          "size": 334612,
+          "sha256": "93f7f13175e179adff9d659e6781c076249c82b95d055a0346b6c949002fb3a1",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T16:16:56+08:00",
+          "term": "2026秋",
+          "group": "2026秋-作业答案",
+          "contributor": "@extrisha",
+          "tags": [
+            "答案"
+          ]
+        },
+        {
+          "id": "工程力学C/资料/2026秋-作业答案/第14次作业.pdf",
+          "title": "第14次作业",
+          "kind": "material",
+          "type": "pdf",
+          "path": "工程力学C/资料/2026秋-作业答案/第14次作业.pdf",
+          "size": 309285,
+          "sha256": "3a0f3368d20075a18efd2713d6b4fdb6e585d1dd5b06c083accf9f1dcb1b336e",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T16:16:56+08:00",
+          "term": "2026秋",
+          "group": "2026秋-作业答案",
+          "contributor": "@extrisha",
+          "tags": [
+            "答案"
+          ]
+        },
+        {
+          "id": "工程力学C/资料/2026秋-作业答案/第15次作业.pdf",
+          "title": "第15次作业",
+          "kind": "material",
+          "type": "pdf",
+          "path": "工程力学C/资料/2026秋-作业答案/第15次作业.pdf",
+          "size": 132662,
+          "sha256": "8403c38960e159bd447c6a7995491a3a87e35418d59a6a3e0116a958d223f39c",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T16:16:56+08:00",
+          "term": "2026秋",
+          "group": "2026秋-作业答案",
+          "contributor": "@extrisha",
+          "tags": [
+            "答案"
+          ]
+        },
+        {
+          "id": "工程力学C/资料/2026秋-作业答案/第16次作业.pdf",
+          "title": "第16次作业",
+          "kind": "material",
+          "type": "pdf",
+          "path": "工程力学C/资料/2026秋-作业答案/第16次作业.pdf",
+          "size": 633197,
+          "sha256": "9a84e9793d21fd01fd2f1e3b90f72465dcc7d1adde658ac5302ed415c817e49e",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T16:16:56+08:00",
+          "term": "2026秋",
+          "group": "2026秋-作业答案",
+          "contributor": "@extrisha",
+          "tags": [
+            "答案"
+          ]
+        },
+        {
+          "id": "工程力学C/资料/2026秋-作业答案/第1次作业.pdf",
+          "title": "第1次作业",
+          "kind": "material",
+          "type": "pdf",
+          "path": "工程力学C/资料/2026秋-作业答案/第1次作业.pdf",
+          "size": 85765,
+          "sha256": "45dad4e652ab543a90b0e36a257e5657ec363e5b53097737d28a827b5af00d47",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T16:16:56+08:00",
+          "term": "2026秋",
+          "group": "2026秋-作业答案",
+          "contributor": "@extrisha",
+          "tags": [
+            "答案"
+          ]
+        },
+        {
+          "id": "工程力学C/资料/2026秋-作业答案/第2次作业.pdf",
+          "title": "第2次作业",
+          "kind": "material",
+          "type": "pdf",
+          "path": "工程力学C/资料/2026秋-作业答案/第2次作业.pdf",
+          "size": 254589,
+          "sha256": "7f97aca46c4faa07d6f44ed8694e0c9e78419fa23fedaac9e57ec491493f146c",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T16:16:56+08:00",
+          "term": "2026秋",
+          "group": "2026秋-作业答案",
+          "contributor": "@extrisha",
+          "tags": [
+            "答案"
+          ]
+        },
+        {
+          "id": "工程力学C/资料/2026秋-作业答案/第3次作业.pdf",
+          "title": "第3次作业",
+          "kind": "material",
+          "type": "pdf",
+          "path": "工程力学C/资料/2026秋-作业答案/第3次作业.pdf",
+          "size": 413161,
+          "sha256": "7da6539dd1faa58596d8e2a64ffb4515f0e2db56e87aebeb225b363ce02f41c0",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T16:16:56+08:00",
+          "term": "2026秋",
+          "group": "2026秋-作业答案",
+          "contributor": "@extrisha",
+          "tags": [
+            "答案"
+          ]
+        },
+        {
+          "id": "工程力学C/资料/2026秋-作业答案/第4次作业.pdf",
+          "title": "第4次作业",
+          "kind": "material",
+          "type": "pdf",
+          "path": "工程力学C/资料/2026秋-作业答案/第4次作业.pdf",
+          "size": 354050,
+          "sha256": "b504bc6555fed37637cae0efc195a6659fece78bc1fc0b3124d0713ed9ddc71d",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T16:16:56+08:00",
+          "term": "2026秋",
+          "group": "2026秋-作业答案",
+          "contributor": "@extrisha",
+          "tags": [
+            "答案"
+          ]
+        },
+        {
+          "id": "工程力学C/资料/2026秋-作业答案/第5次作业.pdf",
+          "title": "第5次作业",
+          "kind": "material",
+          "type": "pdf",
+          "path": "工程力学C/资料/2026秋-作业答案/第5次作业.pdf",
+          "size": 395077,
+          "sha256": "ac41af39b2d2286bb9022b1176ca12066a2582079180b54bb31d3bcba6e83dd1",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T16:16:56+08:00",
+          "term": "2026秋",
+          "group": "2026秋-作业答案",
+          "contributor": "@extrisha",
+          "tags": [
+            "答案"
+          ]
+        },
+        {
+          "id": "工程力学C/资料/2026秋-作业答案/第6次作业.pdf",
+          "title": "第6次作业",
+          "kind": "material",
+          "type": "pdf",
+          "path": "工程力学C/资料/2026秋-作业答案/第6次作业.pdf",
+          "size": 381380,
+          "sha256": "f5eff5a4fcd2565635c6ffb9882bdbe35d1078f843e38d5b89eb1b70744fee94",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T16:16:56+08:00",
+          "term": "2026秋",
+          "group": "2026秋-作业答案",
+          "contributor": "@extrisha",
+          "tags": [
+            "答案"
+          ]
+        },
+        {
+          "id": "工程力学C/资料/2026秋-作业答案/第7次作业.pdf",
+          "title": "第7次作业",
+          "kind": "material",
+          "type": "pdf",
+          "path": "工程力学C/资料/2026秋-作业答案/第7次作业.pdf",
+          "size": 283384,
+          "sha256": "05a8716880dab758dac3317c7ab03fd93339a8d46258b4a0cbf957ec17cd418f",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T16:16:56+08:00",
+          "term": "2026秋",
+          "group": "2026秋-作业答案",
+          "contributor": "@extrisha",
+          "tags": [
+            "答案"
+          ]
+        },
+        {
+          "id": "工程力学C/资料/2026秋-作业答案/第8次作业.pdf",
+          "title": "第8次作业",
+          "kind": "material",
+          "type": "pdf",
+          "path": "工程力学C/资料/2026秋-作业答案/第8次作业.pdf",
+          "size": 263334,
+          "sha256": "90b23ecc75ddf38c1fff5f799df0849ba48353b963c5b7512f8fdead57c49c57",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T16:16:56+08:00",
+          "term": "2026秋",
+          "group": "2026秋-作业答案",
+          "contributor": "@extrisha",
+          "tags": [
+            "答案"
+          ]
+        },
+        {
+          "id": "工程力学C/资料/2026秋-作业答案/第9次作业.pdf",
+          "title": "第9次作业",
+          "kind": "material",
+          "type": "pdf",
+          "path": "工程力学C/资料/2026秋-作业答案/第9次作业.pdf",
+          "size": 389451,
+          "sha256": "08fc70fbaadfe882bcab6d4c6e93b18f5571c10139ada09aa4528cc9fffbf960",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T16:16:56+08:00",
+          "term": "2026秋",
+          "group": "2026秋-作业答案",
+          "contributor": "@extrisha",
+          "tags": [
+            "答案"
+          ]
+        }
+      ],
+      "contributors": [
+        "@extrisha"
+      ],
+      "readmePath": "工程力学C/README.md"
+    },
+    {
+      "id": "大学物理A(2)",
+      "name": "大学物理A(2)",
+      "dirPath": "大学物理A(2)",
+      "aliases": [
+        "大学物理 A(2)",
+        "大物下",
+        "大学物理A2",
+        "大物A2"
+      ],
+      "resourceCount": 11,
+      "updatedAt": "2026-12-28T14:55:32+08:00",
+      "resources": [
+        {
+          "id": "大学物理A(2)/资料/2026秋-作业答案/07 光的干涉_参考答案-2026.pdf",
+          "title": "07 光的干涉_参考答案-2026",
+          "kind": "material",
+          "type": "pdf",
+          "path": "大学物理A(2)/资料/2026秋-作业答案/07 光的干涉_参考答案-2026.pdf",
+          "size": 425852,
+          "sha256": "927343e14e42ef1c80af4a368618fe5cbd88f3032026abbbed53ad9585858b91",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T14:47:29+08:00",
+          "term": "2026秋",
+          "group": "2026秋-作业答案",
+          "contributor": "@extrisha",
+          "tags": [
+            "答案"
+          ]
+        },
+        {
+          "id": "大学物理A(2)/资料/2026秋-作业答案/08 光的衍射 参考答案.pdf",
+          "title": "08 光的衍射 参考答案",
+          "kind": "material",
+          "type": "pdf",
+          "path": "大学物理A(2)/资料/2026秋-作业答案/08 光的衍射 参考答案.pdf",
+          "size": 441885,
+          "sha256": "4e34afdd937ee3c20b9dfa55965e1704bb01d85d4dbc9e3bccecd6d116e9ab8b",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T14:47:29+08:00",
+          "term": "2026秋",
+          "group": "2026秋-作业答案",
+          "contributor": "@extrisha",
+          "tags": [
+            "答案"
+          ]
+        },
+        {
+          "id": "大学物理A(2)/资料/2026秋-作业答案/09 光的偏振 参考答案 2026.pdf",
+          "title": "09 光的偏振 参考答案 2026",
+          "kind": "material",
+          "type": "pdf",
+          "path": "大学物理A(2)/资料/2026秋-作业答案/09 光的偏振 参考答案 2026.pdf",
+          "size": 404636,
+          "sha256": "f99d3f19945d73878b44a16936fcdc664e1cfae721f9b151ba0dd995cd0583de",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T14:47:29+08:00",
+          "term": "2026秋",
+          "group": "2026秋-作业答案",
+          "contributor": "@extrisha",
+          "tags": [
+            "答案"
+          ]
+        },
+        {
+          "id": "大学物理A(2)/资料/2026秋-作业答案/10 量子力学基础1-参考答案.pdf",
+          "title": "10 量子力学基础1-参考答案",
+          "kind": "material",
+          "type": "pdf",
+          "path": "大学物理A(2)/资料/2026秋-作业答案/10 量子力学基础1-参考答案.pdf",
+          "size": 317935,
+          "sha256": "2165cc563c6e14dd3a3b5a0862cd6aef5d2ab0189a920deddaf656d8e7300f4f",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T14:47:29+08:00",
+          "term": "2026秋",
+          "group": "2026秋-作业答案",
+          "contributor": "@extrisha",
+          "tags": [
+            "答案"
+          ]
+        },
+        {
+          "id": "大学物理A(2)/资料/2026秋-作业答案/11 量子力学基础2  参考答案.pdf",
+          "title": "11 量子力学基础2  参考答案",
+          "kind": "material",
+          "type": "pdf",
+          "path": "大学物理A(2)/资料/2026秋-作业答案/11 量子力学基础2  参考答案.pdf",
+          "size": 275880,
+          "sha256": "4f0adc411ed0ed561da507b7abe246d1fe0a3fe54693eef312c0c904dfd5550a",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T14:47:29+08:00",
+          "term": "2026秋",
+          "group": "2026秋-作业答案",
+          "contributor": "@extrisha",
+          "tags": [
+            "答案"
+          ]
+        },
+        {
+          "id": "大学物理A(2)/资料/2026秋-作业答案/第 11 章 恒定电流的磁场（一）作业参考答案2026.pdf",
+          "title": "第 11 章 恒定电流的磁场（一）作业参考答案2026",
+          "kind": "material",
+          "type": "pdf",
+          "path": "大学物理A(2)/资料/2026秋-作业答案/第 11 章 恒定电流的磁场（一）作业参考答案2026.pdf",
+          "size": 538158,
+          "sha256": "93f422a7dbac53f0a627df554d41e006aa4b8ca495cb40f9e644dae5e6c8146b",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T14:47:29+08:00",
+          "term": "2026秋",
+          "group": "2026秋-作业答案",
+          "contributor": "@extrisha",
+          "tags": [
+            "答案"
+          ]
+        },
+        {
+          "id": "大学物理A(2)/资料/2026秋-作业答案/第 11 章 恒定电流的磁场（二）作业参考答案2026.pdf",
+          "title": "第 11 章 恒定电流的磁场（二）作业参考答案2026",
+          "kind": "material",
+          "type": "pdf",
+          "path": "大学物理A(2)/资料/2026秋-作业答案/第 11 章 恒定电流的磁场（二）作业参考答案2026.pdf",
+          "size": 475290,
+          "sha256": "22df791768bf9811344a9736bcca5213e1bd953a494397ae8fea24cb59e12302",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T14:47:29+08:00",
+          "term": "2026秋",
+          "group": "2026秋-作业答案",
+          "contributor": "@extrisha",
+          "tags": [
+            "答案"
+          ]
+        },
+        {
+          "id": "大学物理A(2)/资料/2026秋-作业答案/第 12 章电磁感应电磁场（一）参考答案2026.pdf",
+          "title": "第 12 章电磁感应电磁场（一）参考答案2026",
+          "kind": "material",
+          "type": "pdf",
+          "path": "大学物理A(2)/资料/2026秋-作业答案/第 12 章电磁感应电磁场（一）参考答案2026.pdf",
+          "size": 582445,
+          "sha256": "35afa88d4736a3ec88e3e2601085d22d504e824ed50105fce2f08544597e1c88",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T14:47:29+08:00",
+          "term": "2026秋",
+          "group": "2026秋-作业答案",
+          "contributor": "@extrisha",
+          "tags": [
+            "答案"
+          ]
+        },
+        {
+          "id": "大学物理A(2)/资料/2026秋-作业答案/第 12 章电磁感应电磁场（二）参考答案2026.pdf",
+          "title": "第 12 章电磁感应电磁场（二）参考答案2026",
+          "kind": "material",
+          "type": "pdf",
+          "path": "大学物理A(2)/资料/2026秋-作业答案/第 12 章电磁感应电磁场（二）参考答案2026.pdf",
+          "size": 261242,
+          "sha256": "29ca24d19994306455a9b082f84c101f72330bd3f66db59501c89d0b51029e51",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T14:47:29+08:00",
+          "term": "2026秋",
+          "group": "2026秋-作业答案",
+          "contributor": "@extrisha",
+          "tags": [
+            "答案"
+          ]
+        },
+        {
+          "id": "大学物理A(2)/资料/2026秋-作业答案/第 13 章 机械振动 作业参考答案 2026.pdf",
+          "title": "第 13 章 机械振动 作业参考答案 2026",
+          "kind": "material",
+          "type": "pdf",
+          "path": "大学物理A(2)/资料/2026秋-作业答案/第 13 章 机械振动 作业参考答案 2026.pdf",
+          "size": 534688,
+          "sha256": "b9102b318f2432ebd291e4072e4ecaa5996d653a5d7162a9ef29ddaeb78995d1",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T14:47:29+08:00",
+          "term": "2026秋",
+          "group": "2026秋-作业答案",
+          "contributor": "@extrisha",
+          "tags": [
+            "答案"
+          ]
+        },
+        {
+          "id": "大学物理A(2)/资料/2026秋-作业答案/第 14 章 机械波 作业参考答案 2026.pdf",
+          "title": "第 14 章 机械波 作业参考答案 2026",
+          "kind": "material",
+          "type": "pdf",
+          "path": "大学物理A(2)/资料/2026秋-作业答案/第 14 章 机械波 作业参考答案 2026.pdf",
+          "size": 455637,
+          "sha256": "c8d31754b80376373cca10fdf1077a8e57a4d8a115a79646f1c545766b4cceb9",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T14:47:29+08:00",
+          "term": "2026秋",
+          "group": "2026秋-作业答案",
+          "contributor": "@extrisha",
+          "tags": [
+            "答案"
+          ]
+        }
+      ],
+      "contributors": [
+        "@extrisha"
+      ],
+      "readmePath": "大学物理A(2)/README.md"
+    },
+    {
+      "id": "概率论与数理统计B",
+      "name": "概率论与数理统计B",
+      "dirPath": "概率论与数理统计B",
+      "aliases": [
+        "概率统计B",
+        "概率B",
+        "概率论B",
+        "概率论与数理统计"
+      ],
+      "resourceCount": 10,
+      "updatedAt": "2026-12-28T16:20:02+08:00",
+      "resources": [
+        {
+          "id": "概率论与数理统计B/试卷/2026秋-期末-模拟/01.pdf",
+          "title": "01",
+          "kind": "paper",
+          "type": "pdf",
+          "path": "概率论与数理统计B/试卷/2026秋-期末-模拟/01.pdf",
+          "size": 239008,
+          "sha256": "657ea48682dfeea27b4faf889bc512928799e5b0e524bfcaac420f107c301a35",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T13:31:51+08:00",
+          "term": "2026秋",
+          "group": "2026秋-期末-模拟",
+          "stage": "期末",
+          "paperType": "模拟",
+          "contributor": "@extrisha",
+          "tags": [
+            "期末",
+            "模拟"
+          ]
+        },
+        {
+          "id": "概率论与数理统计B/试卷/2026秋-期末-模拟/01答案.pdf",
+          "title": "01答案",
+          "kind": "paper",
+          "type": "pdf",
+          "path": "概率论与数理统计B/试卷/2026秋-期末-模拟/01答案.pdf",
+          "size": 168255,
+          "sha256": "8f8a87c6fb38b2fb71639a3688d24a513755ed57303d3d602b04b4a195becaf0",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T13:31:51+08:00",
+          "term": "2026秋",
+          "group": "2026秋-期末-模拟",
+          "stage": "期末",
+          "paperType": "模拟",
+          "contributor": "@extrisha",
+          "tags": [
+            "期末",
+            "模拟",
+            "答案"
+          ]
+        },
+        {
+          "id": "概率论与数理统计B/试卷/2026秋-期末-模拟/02.pdf",
+          "title": "02",
+          "kind": "paper",
+          "type": "pdf",
+          "path": "概率论与数理统计B/试卷/2026秋-期末-模拟/02.pdf",
+          "size": 256026,
+          "sha256": "b8a32e3c03ef7d124ef0fec7add86d4324dbacaa2e7d34b8fe2d6544fa91a014",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T13:31:51+08:00",
+          "term": "2026秋",
+          "group": "2026秋-期末-模拟",
+          "stage": "期末",
+          "paperType": "模拟",
+          "contributor": "@extrisha",
+          "tags": [
+            "期末",
+            "模拟"
+          ]
+        },
+        {
+          "id": "概率论与数理统计B/试卷/2026秋-期末-模拟/02答案.pdf",
+          "title": "02答案",
+          "kind": "paper",
+          "type": "pdf",
+          "path": "概率论与数理统计B/试卷/2026秋-期末-模拟/02答案.pdf",
+          "size": 4026950,
+          "sha256": "1e401de5d4221e637ab46b3a8958c1e6856ad5f3e2a0b5eec37c4a0c7653a5fb",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T13:31:51+08:00",
+          "term": "2026秋",
+          "group": "2026秋-期末-模拟",
+          "stage": "期末",
+          "paperType": "模拟",
+          "contributor": "@extrisha",
+          "tags": [
+            "期末",
+            "模拟",
+            "答案"
+          ]
+        },
+        {
+          "id": "概率论与数理统计B/试卷/2026秋-期末-模拟/03.pdf",
+          "title": "03",
+          "kind": "paper",
+          "type": "pdf",
+          "path": "概率论与数理统计B/试卷/2026秋-期末-模拟/03.pdf",
+          "size": 327770,
+          "sha256": "e3b3ceb1f4a0be8bea7093ff31d15a423a615e44c030d04746460cfcb3baaf4a",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T13:31:51+08:00",
+          "term": "2026秋",
+          "group": "2026秋-期末-模拟",
+          "stage": "期末",
+          "paperType": "模拟",
+          "contributor": "@extrisha",
+          "tags": [
+            "期末",
+            "模拟"
+          ]
+        },
+        {
+          "id": "概率论与数理统计B/试卷/2026秋-期末-模拟/03答案.pdf",
+          "title": "03答案",
+          "kind": "paper",
+          "type": "pdf",
+          "path": "概率论与数理统计B/试卷/2026秋-期末-模拟/03答案.pdf",
+          "size": 415030,
+          "sha256": "a80c0a7ad6d0d4bea9581db335a4dc520dc8279fdfd3b1e292da533ffce0775b",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T13:31:51+08:00",
+          "term": "2026秋",
+          "group": "2026秋-期末-模拟",
+          "stage": "期末",
+          "paperType": "模拟",
+          "contributor": "@extrisha",
+          "tags": [
+            "期末",
+            "模拟",
+            "答案"
+          ]
+        },
+        {
+          "id": "概率论与数理统计B/试卷/2026秋-期末-模拟/04.pdf",
+          "title": "04",
+          "kind": "paper",
+          "type": "pdf",
+          "path": "概率论与数理统计B/试卷/2026秋-期末-模拟/04.pdf",
+          "size": 250796,
+          "sha256": "733cc6bcf04943dba235e3f2b7eeb28e47a445cf3086ff8957889a53cbda3064",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T13:31:51+08:00",
+          "term": "2026秋",
+          "group": "2026秋-期末-模拟",
+          "stage": "期末",
+          "paperType": "模拟",
+          "contributor": "@extrisha",
+          "tags": [
+            "期末",
+            "模拟"
+          ]
+        },
+        {
+          "id": "概率论与数理统计B/试卷/2026秋-期末-模拟/04答案.pdf",
+          "title": "04答案",
+          "kind": "paper",
+          "type": "pdf",
+          "path": "概率论与数理统计B/试卷/2026秋-期末-模拟/04答案.pdf",
+          "size": 148847,
+          "sha256": "fdd369ab862b96911ecdd91ebd57ae3277e0e478a8cc3ddb9d8079952fee0023",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T13:31:51+08:00",
+          "term": "2026秋",
+          "group": "2026秋-期末-模拟",
+          "stage": "期末",
+          "paperType": "模拟",
+          "contributor": "@extrisha",
+          "tags": [
+            "期末",
+            "模拟",
+            "答案"
+          ]
+        },
+        {
+          "id": "概率论与数理统计B/试卷/2026秋-期末-模拟/05.pdf",
+          "title": "05",
+          "kind": "paper",
+          "type": "pdf",
+          "path": "概率论与数理统计B/试卷/2026秋-期末-模拟/05.pdf",
+          "size": 353302,
+          "sha256": "3eb39bf987b157e0b7f73554c8dc7a1dad1064f7539e81c73b1cf7945698fb22",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T13:31:51+08:00",
+          "term": "2026秋",
+          "group": "2026秋-期末-模拟",
+          "stage": "期末",
+          "paperType": "模拟",
+          "contributor": "@extrisha",
+          "tags": [
+            "期末",
+            "模拟"
+          ]
+        },
+        {
+          "id": "概率论与数理统计B/试卷/2026秋-期末-模拟/05答案.pdf",
+          "title": "05答案",
+          "kind": "paper",
+          "type": "pdf",
+          "path": "概率论与数理统计B/试卷/2026秋-期末-模拟/05答案.pdf",
+          "size": 264863,
+          "sha256": "8be7a0c6e0d0bc01103be182984a457a0b77a6b56a5adad58364437fc1baa752",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T13:31:51+08:00",
+          "term": "2026秋",
+          "group": "2026秋-期末-模拟",
+          "stage": "期末",
+          "paperType": "模拟",
+          "contributor": "@extrisha",
+          "tags": [
+            "期末",
+            "模拟",
+            "答案"
+          ]
+        }
+      ],
+      "contributors": [
+        "@extrisha"
+      ],
+      "readmePath": "概率论与数理统计B/README.md"
+    },
+    {
+      "id": "电工与电子学",
+      "name": "电工与电子学",
+      "dirPath": "电工与电子学",
+      "aliases": [
+        "电工学",
+        "电工电子"
+      ],
+      "resourceCount": 10,
+      "updatedAt": "2026-12-28T14:47:29+08:00",
+      "resources": [
+        {
+          "id": "电工与电子学/课件/2026秋-沈/第一章.pdf",
+          "title": "第一章",
+          "kind": "slides",
+          "type": "pdf",
+          "path": "电工与电子学/课件/2026秋-沈/第一章.pdf",
+          "size": 4039527,
+          "sha256": "1dd6c286bc0207e3051109e3da3b71d456cc651e1da9018c1f8ba5787b045d25",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T14:47:29+08:00",
+          "term": "2026秋",
+          "group": "2026秋-沈",
+          "contributor": "@extrisha"
+        },
+        {
+          "id": "电工与电子学/课件/2026秋-沈/第七章.pdf",
+          "title": "第七章",
+          "kind": "slides",
+          "type": "pdf",
+          "path": "电工与电子学/课件/2026秋-沈/第七章.pdf",
+          "size": 6358743,
+          "sha256": "e4466389f3b80080b6eaf4e653093065b8e14fe0dd1b55f44aa9caa7b198b7b4",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T14:47:29+08:00",
+          "term": "2026秋",
+          "group": "2026秋-沈",
+          "contributor": "@extrisha"
+        },
+        {
+          "id": "电工与电子学/课件/2026秋-沈/第三章.pdf",
+          "title": "第三章",
+          "kind": "slides",
+          "type": "pdf",
+          "path": "电工与电子学/课件/2026秋-沈/第三章.pdf",
+          "size": 8633734,
+          "sha256": "0b06e0dc8e2c3520dc13db4abea844d425d0da596cf54fccc6475372abb159e3",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T14:47:29+08:00",
+          "term": "2026秋",
+          "group": "2026秋-沈",
+          "contributor": "@extrisha"
+        },
+        {
+          "id": "电工与电子学/课件/2026秋-沈/第九章.pdf",
+          "title": "第九章",
+          "kind": "slides",
+          "type": "pdf",
+          "path": "电工与电子学/课件/2026秋-沈/第九章.pdf",
+          "size": 5111727,
+          "sha256": "a86eb2e0f19ffd353452f50b56be69120701201f01bd2a024ca112af50371e0d",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T14:47:29+08:00",
+          "term": "2026秋",
+          "group": "2026秋-沈",
+          "contributor": "@extrisha"
+        },
+        {
+          "id": "电工与电子学/课件/2026秋-沈/第二章.pdf",
+          "title": "第二章",
+          "kind": "slides",
+          "type": "pdf",
+          "path": "电工与电子学/课件/2026秋-沈/第二章.pdf",
+          "size": 10285020,
+          "sha256": "6b464a770f0ac7e54ebef81dfb6274a2233041190955e09be14e2f55ff124616",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T14:47:29+08:00",
+          "term": "2026秋",
+          "group": "2026秋-沈",
+          "contributor": "@extrisha"
+        },
+        {
+          "id": "电工与电子学/课件/2026秋-沈/第五章.pdf",
+          "title": "第五章",
+          "kind": "slides",
+          "type": "pdf",
+          "path": "电工与电子学/课件/2026秋-沈/第五章.pdf",
+          "size": 3690171,
+          "sha256": "9acff019f14b5342c603baa79a3edf0204ddc0f20d4e871d2c4407f99125ef4a",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T14:47:29+08:00",
+          "term": "2026秋",
+          "group": "2026秋-沈",
+          "contributor": "@extrisha"
+        },
+        {
+          "id": "电工与电子学/课件/2026秋-沈/第八章.pdf",
+          "title": "第八章",
+          "kind": "slides",
+          "type": "pdf",
+          "path": "电工与电子学/课件/2026秋-沈/第八章.pdf",
+          "size": 13295461,
+          "sha256": "c72c83a1113eb9c56fc88fef6434fe816a5af678fa0d07942bab86bb4f4dc397",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T14:47:29+08:00",
+          "term": "2026秋",
+          "group": "2026秋-沈",
+          "contributor": "@extrisha"
+        },
+        {
+          "id": "电工与电子学/课件/2026秋-沈/第十一章.pdf",
+          "title": "第十一章",
+          "kind": "slides",
+          "type": "pdf",
+          "path": "电工与电子学/课件/2026秋-沈/第十一章.pdf",
+          "size": 7725968,
+          "sha256": "6ee12d2c562f3595a4fa589b2ff4f1e26eab57c9933e679f808ca80aba844c3f",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T14:47:29+08:00",
+          "term": "2026秋",
+          "group": "2026秋-沈",
+          "contributor": "@extrisha"
+        },
+        {
+          "id": "电工与电子学/课件/2026秋-沈/第十二章.pdf",
+          "title": "第十二章",
+          "kind": "slides",
+          "type": "pdf",
+          "path": "电工与电子学/课件/2026秋-沈/第十二章.pdf",
+          "size": 3944447,
+          "sha256": "d0d856882ae593787d34a582d7cb5f0c60511b2c2173d4cf4778323dc9ea781c",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T14:47:29+08:00",
+          "term": "2026秋",
+          "group": "2026秋-沈",
+          "contributor": "@extrisha"
+        },
+        {
+          "id": "电工与电子学/课件/2026秋-沈/第四章.pdf",
+          "title": "第四章",
+          "kind": "slides",
+          "type": "pdf",
+          "path": "电工与电子学/课件/2026秋-沈/第四章.pdf",
+          "size": 4800115,
+          "sha256": "a2ffb2a5260da2d76e6180d9adba79e1d1f10d76124336f1b86dfbb1c2ba5232",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T14:47:29+08:00",
+          "term": "2026秋",
+          "group": "2026秋-沈",
+          "contributor": "@extrisha"
+        }
+      ],
+      "contributors": [
+        "@extrisha"
+      ],
+      "readmePath": "电工与电子学/README.md"
+    },
+    {
+      "id": "电路原理",
+      "name": "电路原理",
+      "dirPath": "电路原理",
+      "aliases": [
+        "电路",
+        "电路分析"
+      ],
+      "resourceCount": 1,
+      "updatedAt": "2026-12-28T16:16:56+08:00",
+      "resources": [
+        {
+          "id": "电路原理/资料/电路原理练习册.pdf",
+          "title": "电路原理练习册",
+          "kind": "material",
+          "type": "pdf",
+          "path": "电路原理/资料/电路原理练习册.pdf",
+          "size": 16610321,
+          "sha256": "60dea7cdc415c9ff7529a3d2988e7942286b80371549e2d3c55aba76047e62e8",
+          "origin": "community_archive",
+          "license": "all-rights-reserved-by-author",
+          "updatedAt": "2026-12-28T16:16:56+08:00",
+          "contributor": "@extrisha"
+        }
+      ],
+      "contributors": [
+        "@extrisha"
+      ],
+      "readmePath": "电路原理/README.md"
+    },
+    {
+      "id": "人体生理学",
+      "name": "人体生理学",
+      "dirPath": "人体生理学",
+      "aliases": [
+        "生理学",
+        "人生理"
+      ],
+      "resourceCount": 0,
+      "updatedAt": "2026-12-28T13:31:51+08:00",
+      "resources": [],
+      "readmePath": "人体生理学/README.md"
+    },
+    {
+      "id": "人体解剖学",
+      "name": "人体解剖学",
+      "dirPath": "人体解剖学",
+      "aliases": [
+        "解剖学",
+        "人解"
+      ],
+      "resourceCount": 0,
+      "updatedAt": "2026-12-28T13:31:51+08:00",
+      "resources": [],
+      "readmePath": "人体解剖学/README.md"
+    },
+    {
+      "id": "大学物理A(1)",
+      "name": "大学物理A(1)",
+      "dirPath": "大学物理A(1)",
+      "aliases": [
+        "大学物理 A(1)",
+        "大物上",
+        "大学物理A1",
+        "大物A1"
+      ],
+      "resourceCount": 0,
+      "updatedAt": "2026-12-28T13:31:51+08:00",
+      "resources": [],
+      "readmePath": "大学物理A(1)/README.md"
+    },
+    {
+      "id": "工程制图(1)",
+      "name": "工程制图(1)",
+      "dirPath": "工程制图(1)",
+      "aliases": [
+        "工程制图1",
+        "工图1",
+        "工图上"
+      ],
+      "resourceCount": 0,
+      "updatedAt": "2026-12-28T15:03:11+08:00",
+      "resources": [],
+      "readmePath": "工程制图(1)/README.md"
+    },
+    {
+      "id": "工程制图(2)",
+      "name": "工程制图(2)",
+      "dirPath": "工程制图(2)",
+      "aliases": [
+        "工程制图2",
+        "工图2",
+        "工图下"
+      ],
+      "resourceCount": 0,
+      "updatedAt": "2026-12-28T13:31:51+08:00",
+      "resources": [],
+      "readmePath": "工程制图(2)/README.md"
+    },
+    {
+      "id": "工程学导论(1组)",
+      "name": "工程学导论",
+      "dirPath": "工程学导论(1组)",
+      "aliases": [
+        "工程学导论(1组)",
+        "工程导论"
+      ],
+      "resourceCount": 0,
+      "updatedAt": "2026-12-28T15:08:42+08:00",
+      "resources": [],
+      "readmePath": "工程学导论(1组)/README.md"
+    },
+    {
+      "id": "数字电子技术",
+      "name": "数字电子技术",
+      "dirPath": "数字电子技术",
+      "aliases": [
+        "数电",
+        "数字电路",
+        "数字电子技术基础"
+      ],
+      "resourceCount": 0,
+      "updatedAt": "2026-12-28T13:31:51+08:00",
+      "resources": [],
+      "readmePath": "数字电子技术/README.md"
+    },
+    {
+      "id": "普通化学B",
+      "name": "普通化学B",
+      "dirPath": "普通化学B",
+      "aliases": [
+        "普通化学 B",
+        "普化B",
+        "普化",
+        "普通化学"
+      ],
+      "resourceCount": 0,
+      "updatedAt": "2026-12-28T13:31:51+08:00",
+      "resources": [],
+      "readmePath": "普通化学B/README.md"
+    },
+    {
+      "id": "普通化学实验",
+      "name": "普通化学实验",
+      "dirPath": "普通化学实验",
+      "aliases": [
+        "普化实验"
+      ],
+      "resourceCount": 0,
+      "updatedAt": "2026-12-28T13:31:51+08:00",
+      "resources": [],
+      "readmePath": "普通化学实验/README.md"
+    },
+    {
+      "id": "模拟电子技术",
+      "name": "模拟电子技术",
+      "dirPath": "模拟电子技术",
+      "aliases": [
+        "模电",
+        "模拟电路",
+        "模拟电子技术基础"
+      ],
+      "resourceCount": 0,
+      "updatedAt": "2026-12-28T13:31:51+08:00",
+      "resources": [],
+      "readmePath": "模拟电子技术/README.md"
+    },
+    {
+      "id": "线性代数B",
+      "name": "线性代数B",
+      "dirPath": "线性代数B",
+      "aliases": [
+        "线性代数 B",
+        "线代B",
+        "线代",
+        "线性代数"
+      ],
+      "resourceCount": 0,
+      "updatedAt": "2026-12-28T13:31:51+08:00",
+      "resources": [],
+      "readmePath": "线性代数B/README.md"
+    },
+    {
+      "id": "高等数学A(1)",
+      "name": "高等数学A(1)",
+      "dirPath": "高等数学A(1)",
+      "aliases": [
+        "高等数学 A(1)",
+        "高数上",
+        "高等数学A1",
+        "高等数学(上)"
+      ],
+      "resourceCount": 0,
+      "updatedAt": "2026-12-28T13:31:51+08:00",
+      "resources": [],
+      "readmePath": "高等数学A(1)/README.md"
+    },
+    {
+      "id": "高等数学A(2)",
+      "name": "高等数学A(2)",
+      "dirPath": "高等数学A(2)",
+      "aliases": [
+        "高等数学 A(2)",
+        "高数下",
+        "高等数学A2",
+        "高等数学(下)"
+      ],
+      "resourceCount": 0,
+      "updatedAt": "2026-12-28T13:31:51+08:00",
+      "resources": [],
+      "readmePath": "高等数学A(2)/README.md"
+    }
+  ]
+}

@@ -22,7 +22,9 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Build dist/index.json and static files
+      - name: Build dist/index.json, contributors.svg and static files
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/build_index.py
 
       - name: Publish index.json mirror to `index` branch

@@ -10,8 +10,11 @@
 from __future__ import annotations
 
 import argparse
+import base64
 import hashlib
+import html
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -20,6 +23,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 from urllib.parse import quote, urlparse
+from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parent.parent
 REPO_JSON = ROOT / "repo.json"
@@ -219,47 +223,159 @@ def resolve_file_meta(
     return merged
 
 
-def format_contributors_block(contributors: list[str], per_row: int = 7) -> str:
-    """渲染 GitHub 头像致谢墙（@GitHubID 显示头像+链接，纯昵称显示在下方文字行）。"""
+def fetch_github_repo_contributors() -> list[str]:
+    """在 GitHub Actions 环境自动补充拉取仓库 PR/commit 贡献者（自动跳过 bot）。"""
+    repo_slug = os.environ.get("GITHUB_REPOSITORY", "").strip()
+    token = os.environ.get("GITHUB_TOKEN", "").strip()
+    if not repo_slug or not token:
+        return []
+    url = f"https://api.github.com/repos/{repo_slug}/contributors?per_page=100"
+    req = Request(
+        url,
+        headers={
+            "Accept": "application/vnd.github+json",
+            "Authorization": f"Bearer {token}",
+            "User-Agent": "usst-icicles-builder",
+        },
+    )
+    try:
+        with urlopen(req, timeout=10) as resp:
+            items = json.loads(resp.read().decode("utf-8"))
+        if not isinstance(items, list):
+            return []
+        handles: list[str] = []
+        for item in items:
+            if not isinstance(item, dict):
+                continue
+            if item.get("type") == "Bot":
+                continue
+            login = str(item.get("login") or "").strip()
+            if login and not login.endswith("[bot]"):
+                handles.append(f"@{login}")
+        return handles
+    except Exception as exc:
+        print(f"[warn] 拉取 GitHub 仓库贡献者失败，已忽略: {exc}", file=sys.stderr)
+        return []
+
+
+def fetch_avatar_data_uri(handle: str) -> str | None:
+    url = f"https://github.com/{quote(handle)}.png?size=96"
+    req = Request(url, headers={"User-Agent": "usst-icicles-builder"})
+    try:
+        with urlopen(req, timeout=10) as resp:
+            data = resp.read()
+            ctype = (resp.headers.get("Content-Type") or "image/png").split(";")[0].strip()
+            if not data or not ctype.startswith("image/"):
+                return None
+            b64 = base64.b64encode(data).decode("ascii")
+            return f"data:{ctype};base64,{b64}"
+    except Exception as exc:
+        print(f"[warn] 拉取 @{handle} 头像失败，改用首字母占位: {exc}", file=sys.stderr)
+        return None
+
+
+def build_contributors_svg(handles: list[str], columns: int = 12) -> str:
+    """生成 1:1 复刻 contrib.rocks 风格的 12 列圆形细边框头像墙 SVG。"""
+    size = 64
+    gap = 6
+    pad = 4
+    r = size / 2 - 0.5
+
+    if not handles:
+        return (
+            '<svg xmlns="http://www.w3.org/2000/svg" width="1" height="1" '
+            'viewBox="0 0 1 1"></svg>\n'
+        )
+
+    cols = min(len(handles), columns)
+    rows = (len(handles) + columns - 1) // columns
+    width = cols * size + (cols - 1) * gap + pad * 2
+    height = rows * size + (rows - 1) * gap + pad * 2
+
+    defs: list[str] = []
+    body: list[str] = []
+
+    for idx, handle in enumerate(handles):
+        row = idx // columns
+        col = idx % columns
+        x = pad + col * (size + gap)
+        y = pad + row * (size + gap)
+        cx = x + size / 2
+        cy = y + size / 2
+        esc_handle = html.escape(handle)
+
+        defs.append(
+            f'    <clipPath id="avatar-clip-{idx}">'
+            f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r:.1f}" />'
+            f"</clipPath>"
+        )
+
+        data_uri = fetch_avatar_data_uri(handle)
+        if data_uri:
+            inner = (
+                f'<image href="{data_uri}" x="{x}" y="{y}" width="{size}" height="{size}" '
+                f'preserveAspectRatio="xMidYMid slice" clip-path="url(#avatar-clip-{idx})" />'
+            )
+        else:
+            initial = html.escape(handle[0].upper())
+            inner = (
+                f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r:.1f}" fill="#e6edf3" />'
+                f'<text x="{cx:.1f}" y="{cy + 7:.1f}" text-anchor="middle" '
+                f'font-family="system-ui, -apple-system, sans-serif" font-size="22" '
+                f'font-weight="600" fill="#57606a">{initial}</text>'
+            )
+
+        body.append(
+            f"  <g>"
+            f"<title>@{esc_handle}</title>"
+            f"{inner}"
+            f'<circle cx="{cx:.1f}" cy="{cy:.1f}" r="{r:.1f}" fill="none" '
+            f'stroke="#c0c8d0" stroke-width="1.2" />'
+            f"</g>"
+        )
+
+    return "\n".join(
+        [
+            f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
+            f'viewBox="0 0 {width} {height}" role="img" aria-label="贡献者头像墙">',
+            "  <defs>",
+            *defs,
+            "  </defs>",
+            *body,
+            "</svg>",
+            "",
+        ]
+    )
+
+
+def format_contributors_block(index_doc: dict[str, Any]) -> str:
+    """渲染 README 贡献者区块（圆形头像墙 SVG + 非 GitHub 纯昵称文字行）。"""
+    contributors = index_doc.get("contributors") or []
+    repo = index_doc.get("repo") or {}
+    homepage = str(repo.get("homepage") or "https://github.com/extrisha/usst-icicles").rstrip("/")
+    web_url = str(repo.get("webUrl") or "https://icicles.sawayaka516.top").rstrip("/")
+
     github_handles: list[str] = []
     plain_names: list[str] = []
     for raw in contributors:
-        name = raw.strip()
+        name = str(raw).strip()
         m = GITHUB_HANDLE_RE.match(name)
         if m:
             github_handles.append(m.group(1))
         elif name:
             plain_names.append(name)
 
-    parts: list[str] = [CONTRIB_START]
-    if not github_handles and not plain_names:
-        parts.append(
-            "感谢每一位分享试卷、课件与笔记的同学！欢迎通过 PR 或 Issue 投稿，并在 `course.json` 或表单中留下你的昵称 / `@GitHubID`。"
-        )
-        parts.append(CONTRIB_END)
-        return "\n".join(parts)
-
-    parts.append("感谢以下同学的无私分享（排名不分先后）：")
+    parts: list[str] = [CONTRIB_START, "感谢所有为本项目做出贡献的朋友们！"]
     if github_handles:
-        rows: list[str] = ["", "<table>"]
-        for i in range(0, len(github_handles), per_row):
-            chunk = github_handles[i : i + per_row]
-            rows.append("  <tr>")
-            for handle in chunk:
-                rows.append(
-                    f'    <td align="center" width="96">'
-                    f'<a href="https://github.com/{handle}">'
-                    f'<img src="https://github.com/{handle}.png?size=96" width="52" height="52" alt="@{handle}" /><br />'
-                    f"<sub><b>@{handle}</b></sub>"
-                    f"</a></td>"
-                )
-            rows.append("  </tr>")
-        rows.append("</table>")
-        parts.append("\n".join(rows))
+        parts.append("")
+        parts.append(f'<a href="{homepage}/graphs/contributors">')
+        parts.append(f'  <img src="{web_url}/contributors.svg" alt="贡献者" />')
+        parts.append("</a>")
 
     if plain_names:
         prefix = "其他署名贡献者：" if github_handles else ""
-        parts.append("\n" + prefix + " · ".join(plain_names))
+        parts.append("")
+        parts.append(prefix + " · ".join(plain_names))
 
     parts.append(CONTRIB_END)
     return "\n".join(parts)
@@ -341,8 +457,9 @@ def build_index() -> tuple[dict[str, Any] | None, list[Path], list[str]]:
             return
         assert name is not None
         cleaned = name.strip()
-        if cleaned not in seen_all_contributors:
-            seen_all_contributors.add(cleaned)
+        key = cleaned.lower() if cleaned.startswith("@") else cleaned
+        if key not in seen_all_contributors:
+            seen_all_contributors.add(key)
             all_contributors.append(cleaned)
 
     for name in extra_contributors:
@@ -663,6 +780,9 @@ def build_index() -> tuple[dict[str, Any] | None, list[Path], list[str]]:
 
     courses_out.sort(key=lambda c: (-c["resourceCount"], c["name"]))
 
+    for gh_handle in fetch_github_repo_contributors():
+        record_global_contributor(gh_handle)
+
     index_doc: dict[str, Any] = {
         "schemaVersion": int(repo.get("schemaVersion") or 1),
         "generatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
@@ -702,6 +822,14 @@ def write_dist(index_doc: dict[str, Any], copied_files: list[Path]) -> None:
         encoding="utf-8",
     )
 
+    github_handles: list[str] = []
+    for raw in index_doc.get("contributors") or []:
+        m = GITHUB_HANDLE_RE.match(str(raw).strip())
+        if m:
+            github_handles.append(m.group(1))
+    svg_content = build_contributors_svg(github_handles)
+    (DIST_DIR / "contributors.svg").write_text(svg_content, encoding="utf-8")
+
     for src in copied_files:
         rel = src.relative_to(COURSES_DIR)
         dst = files_root / rel
@@ -711,6 +839,11 @@ def write_dist(index_doc: dict[str, Any], copied_files: list[Path]) -> None:
     headers_content = "\n".join(
         [
             "/index.json",
+            "  Access-Control-Allow-Origin: *",
+            "  Cache-Control: public, max-age=300, stale-while-revalidate=3600",
+            "",
+            "/contributors.svg",
+            "  Content-Type: image/svg+xml; charset=utf-8",
             "  Access-Control-Allow-Origin: *",
             "  Cache-Control: public, max-age=300, stale-while-revalidate=3600",
             "",
@@ -751,8 +884,7 @@ def update_readme(index_doc: dict[str, Any]) -> bool:
         updated = pattern.sub("\n".join(lines), updated, count=1)
 
     if CONTRIB_START in updated and CONTRIB_END in updated:
-        contributors = index_doc.get("contributors") or []
-        contrib_block = format_contributors_block(contributors)
+        contrib_block = format_contributors_block(index_doc)
         c_pattern = re.compile(
             re.escape(CONTRIB_START) + r".*?" + re.escape(CONTRIB_END),
             flags=re.DOTALL,

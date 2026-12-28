@@ -105,16 +105,14 @@ courses/
 
 </details>
 
-## 致谢与贡献者
+## 贡献者 ✨
 
 <!-- CONTRIBUTORS:START -->
-感谢以下同学的无私分享（排名不分先后）：
+感谢所有为本项目做出贡献的朋友们！
 
-<table>
-  <tr>
-    <td align="center" width="96"><a href="https://github.com/extrisha"><img src="https://github.com/extrisha.png?size=96" width="52" height="52" alt="@extrisha" /><br /><sub><b>@extrisha</b></sub></a></td>
-  </tr>
-</table>
+<a href="https://github.com/extrisha/usst-icicles/graphs/contributors">
+  <img src="https://icicles.sawayaka516.top/contributors.svg" alt="贡献者" />
+</a>
 <!-- CONTRIBUTORS:END -->
 
 ## 许可协议

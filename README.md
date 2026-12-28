@@ -1,4 +1,4 @@
-# [上海理工大学课程攻略共享计划](https://github.com/extrisha/usst-icicles/tree/main/courses)
+# [上海理工大学课程攻略共享计划](https://icicles.sawayaka516.top)
 
 ```text
 这个项目本是和朋友们闲聊时的临时起意。

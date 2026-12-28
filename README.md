@@ -76,14 +76,12 @@ courses/
 ## 致谢与贡献者
 
 <!-- CONTRIBUTORS:START -->
-感谢每一位分享试卷、课件与笔记的同学！欢迎通过 PR 或 Issue 投稿，并在 `course.json` 或表单中留下你的昵称 / `@GitHubID`。
+
 <!-- CONTRIBUTORS:END -->
 
 ## 许可协议
 
-由贡献者编写部分的许可如下：
-
-[CC BY-NC-SA 4.0](LICENSE-CONTENT)
+由贡献者编写部分的许可：[CC BY-NC-SA 4.0](LICENSE-CONTENT)
 
 >资料仅供参考，请自己判断其适用性。
 >

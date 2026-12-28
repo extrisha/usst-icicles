@@ -219,12 +219,50 @@ def resolve_file_meta(
     return merged
 
 
-def format_contributor_md(name: str) -> str:
-    m = GITHUB_HANDLE_RE.match(name.strip())
-    if m:
-        handle = m.group(1)
-        return f"[@{handle}](https://github.com/{handle})"
-    return name.strip()
+def format_contributors_block(contributors: list[str], per_row: int = 7) -> str:
+    """渲染 GitHub 头像致谢墙（@GitHubID 显示头像+链接，纯昵称显示在下方文字行）。"""
+    github_handles: list[str] = []
+    plain_names: list[str] = []
+    for raw in contributors:
+        name = raw.strip()
+        m = GITHUB_HANDLE_RE.match(name)
+        if m:
+            github_handles.append(m.group(1))
+        elif name:
+            plain_names.append(name)
+
+    parts: list[str] = [CONTRIB_START]
+    if not github_handles and not plain_names:
+        parts.append(
+            "感谢每一位分享试卷、课件与笔记的同学！欢迎通过 PR 或 Issue 投稿，并在 `course.json` 或表单中留下你的昵称 / `@GitHubID`。"
+        )
+        parts.append(CONTRIB_END)
+        return "\n".join(parts)
+
+    parts.append("感谢以下同学的无私分享（排名不分先后）：")
+    if github_handles:
+        rows: list[str] = ["", "<table>"]
+        for i in range(0, len(github_handles), per_row):
+            chunk = github_handles[i : i + per_row]
+            rows.append("  <tr>")
+            for handle in chunk:
+                rows.append(
+                    f'    <td align="center" width="96">'
+                    f'<a href="https://github.com/{handle}">'
+                    f'<img src="https://github.com/{handle}.png?size=96" width="52" height="52" alt="@{handle}" /><br />'
+                    f"<sub><b>@{handle}</b></sub>"
+                    f"</a></td>"
+                )
+            rows.append("  </tr>")
+        rows.append("</table>")
+        parts.append("\n".join(rows))
+
+    if plain_names:
+        prefix = "其他署名贡献者：" if github_handles else ""
+        parts.append("\n" + prefix + " · ".join(plain_names))
+
+    parts.append(CONTRIB_END)
+    return "\n".join(parts)
 
 
 def validate_https_url(url: str) -> bool:
@@ -714,15 +752,7 @@ def update_readme(index_doc: dict[str, Any]) -> bool:
 
     if CONTRIB_START in updated and CONTRIB_END in updated:
         contributors = index_doc.get("contributors") or []
-        if contributors:
-            formatted = " · ".join(format_contributor_md(name) for name in contributors)
-            contrib_block = f"{CONTRIB_START}\n感谢以下同学的无私分享（排名不分先后）：\n\n{formatted}\n{CONTRIB_END}"
-        else:
-            contrib_block = (
-                f"{CONTRIB_START}\n"
-                "感谢每一位分享试卷、课件与笔记的同学！欢迎通过 PR 或 Issue 投稿，并在 `course.json` 或表单中留下你的昵称 / `@GitHubID`。\n"
-                f"{CONTRIB_END}"
-            )
+        contrib_block = format_contributors_block(contributors)
         c_pattern = re.compile(
             re.escape(CONTRIB_START) + r".*?" + re.escape(CONTRIB_END),
             flags=re.DOTALL,

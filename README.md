@@ -110,7 +110,11 @@ courses/
 <!-- CONTRIBUTORS:START -->
 感谢以下同学的无私分享（排名不分先后）：
 
-[@extrisha](https://github.com/extrisha)
+<table>
+  <tr>
+    <td align="center" width="96"><a href="https://github.com/extrisha"><img src="https://github.com/extrisha.png?size=96" width="52" height="52" alt="@extrisha" /><br /><sub><b>@extrisha</b></sub></a></td>
+  </tr>
+</table>
 <!-- CONTRIBUTORS:END -->
 
 ## 许可协议

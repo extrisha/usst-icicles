@@ -1,5 +1,5 @@
 blank_issues_enabled: false
 contact_links:
-  - name: 查看投稿与目录规范
-    url: https://github.com/extrisha/OpenXam-USST/blob/main/CONTRIBUTING.md
-    about: 熟悉 Git 的同学可直接按规范提 PR
+  - name: 查看投稿指南与 AI 一键提示词
+    url: https://github.com/extrisha/usst-icicles#如何投稿
+    about: 会用 Git 或 AI 编程工具的同学可直接按规范提 PR

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""一键创建符合 OpenXam-USST 规范的新课程骨架。
+"""一键创建符合 usst-icicles 规范的新课程骨架。
 
 用法：
   python scripts/new_course.py "大学英语(1)"
@@ -18,7 +18,7 @@ COURSES_DIR = ROOT / "courses"
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="创建符合 OpenXam-USST 规范的课程目录骨架")
+    parser = argparse.ArgumentParser(description="创建符合 usst-icicles 规范的课程目录骨架")
     parser.add_argument("name", help="课程名称（同时作为 courses/ 下的文件夹名）")
     parser.add_argument("--alias", action="append", default=[], help="可选简称/别名，可重复传入")
     args = parser.parse_args()

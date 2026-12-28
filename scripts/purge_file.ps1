@@ -16,15 +16,15 @@ if ([string]::IsNullOrWhiteSpace($normalized)) {
     exit 1
 }
 
-Write-Host "=== OpenXam-USST 版权/隐私撤稿清理指引 ===" -ForegroundColor Yellow
+Write-Host "=== usst-icicles 版权/隐私撤稿清理指引 ===" -ForegroundColor Yellow
 Write-Host "目标文件: $normalized"
 Write-Host ""
 Write-Host "1. 确认已安装 git-filter-repo（可用 pip/uv 或 scoop 安装）：" -ForegroundColor Cyan
 Write-Host "   git filter-repo --version"
 Write-Host ""
 Write-Host "2. 建议在全新裸克隆中执行清理，避免污染本地工作区：" -ForegroundColor Cyan
-Write-Host "   git clone --mirror https://github.com/extrisha/OpenXam-USST.git openxam-purge.git"
-Write-Host "   cd openxam-purge.git"
+Write-Host "   git clone --mirror https://github.com/extrisha/usst-icicles.git usst-icicles-purge.git"
+Write-Host "   cd usst-icicles-purge.git"
 Write-Host "   git filter-repo --invert-paths --path `"$normalized`""
 Write-Host ""
 Write-Host "3. 如该文件在 course.json 的 fileMeta / externalResources 中有登记，请同步删除对应条目并提交。" -ForegroundColor Cyan

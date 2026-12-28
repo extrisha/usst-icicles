@@ -1,23 +1,23 @@
 {
   "schemaVersion": 1,
-  "id": "openxam-usst",
-  "name": "OpenXam-USST 上理复习资料库",
-  "shortName": "OpenXam-USST",
+  "id": "usst-icicles",
+  "name": "usst-icicles 上理课程资料库",
+  "shortName": "usst-icicles",
   "description": "上海理工大学开源课程试卷、课件与复习资料社区仓库",
   "school": "上海理工大学",
-  "homepage": "https://github.com/extrisha/OpenXam-USST",
-  "webUrl": "https://openxam.sawayaka516.top",
-  "contributeUrl": "https://github.com/extrisha/OpenXam-USST/issues/new?template=submit_material.yml",
-  "takedownUrl": "https://github.com/extrisha/OpenXam-USST/issues/new?template=copyright_takedown.yml",
+  "homepage": "https://github.com/extrisha/usst-icicles",
+  "webUrl": "https://icicles.sawayaka516.top",
+  "contributeUrl": "https://github.com/extrisha/usst-icicles/issues/new?template=submit_material.yml",
+  "takedownUrl": "https://github.com/extrisha/usst-icicles/issues/new?template=copyright_takedown.yml",
   "indexMirrors": [
-    "https://openxam.sawayaka516.top/index.json",
-    "https://raw.githubusercontent.com/extrisha/OpenXam-USST/index/index.json",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/extrisha/OpenXam-USST/index/index.json"
+    "https://icicles.sawayaka516.top/index.json",
+    "https://raw.githubusercontent.com/extrisha/usst-icicles/index/index.json",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/extrisha/usst-icicles/index/index.json"
   ],
   "fileBaseUrls": [
-    "https://openxam.sawayaka516.top/files/",
-    "https://raw.githubusercontent.com/extrisha/OpenXam-USST/main/courses/",
-    "https://gh-proxy.com/https://raw.githubusercontent.com/extrisha/OpenXam-USST/main/courses/"
+    "https://icicles.sawayaka516.top/files/",
+    "https://raw.githubusercontent.com/extrisha/usst-icicles/main/courses/",
+    "https://gh-proxy.com/https://raw.githubusercontent.com/extrisha/usst-icicles/main/courses/"
   ],
   "maxRepoFileBytes": 15728640,
   "rules": {

@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""OpenXam-USST 索引构建与校验工具（仅依赖 Python 标准库）。
+"""usst-icicles 索引构建与校验工具（仅依赖 Python 标准库）。
 
 用法：
   python scripts/build_index.py --check           # 仅校验仓库规范与文件限制（CI PR 检查）
   python scripts/build_index.py                   # 校验并构建 dist/index.json 与 dist/files/
-  python scripts/build_index.py --update-readme   # 构建并同步更新 README.md 课程总表
+  python scripts/build_index.py --update-readme   # 构建并同步更新 README.md 致谢区
 """
 
 from __future__ import annotations
@@ -629,9 +629,9 @@ def build_index() -> tuple[dict[str, Any] | None, list[Path], list[str]]:
         "schemaVersion": int(repo.get("schemaVersion") or 1),
         "generatedAt": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "repo": {
-            "id": repo.get("id", "openxam-usst"),
-            "name": repo.get("name", "OpenXam-USST"),
-            "shortName": repo.get("shortName", "OpenXam-USST"),
+            "id": repo.get("id", "usst-icicles"),
+            "name": repo.get("name", "usst-icicles"),
+            "shortName": repo.get("shortName", "usst-icicles"),
             "description": repo.get("description", ""),
             "school": repo.get("school", ""),
             "homepage": repo.get("homepage", ""),
@@ -736,9 +736,9 @@ def update_readme(index_doc: dict[str, Any]) -> bool:
 
 
 def main() -> int:
-    parser = argparse.ArgumentParser(description="OpenXam-USST 索引校验与构建工具")
+    parser = argparse.ArgumentParser(description="usst-icicles 索引校验与构建工具")
     parser.add_argument("--check", action="store_true", help="仅执行规范校验，不写入 dist/")
-    parser.add_argument("--update-readme", action="store_true", help="同步更新 README.md 中的课程索引表")
+    parser.add_argument("--update-readme", action="store_true", help="同步更新 README.md 自动生成区块")
     args = parser.parse_args()
 
     index_doc, copied_files, errors = build_index()
@@ -758,7 +758,7 @@ def main() -> int:
 
     if args.update_readme:
         changed = update_readme(index_doc)
-        print("已更新 README.md 课程索引表。" if changed else "README.md 课程索引表无需更新。")
+        print("已更新 README.md。" if changed else "README.md 无需更新。")
 
     return 0
 

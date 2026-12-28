@@ -1,6 +1,6 @@
-# OpenXam 数据协议规范（Schema v1）
+# usst-icicles 数据协议规范（Schema v1）
 
-本文档定义 `OpenXam-USST` 的 `course.json` 输入规范、仓库硬性命名规则与 CI 输出的 `index.json` 协议，供 `web/` 静态浏览页与「理堂」扩展模块对接。
+本文档定义 `usst-icicles` 的 `course.json` 输入规范、仓库硬性命名规则与 CI 输出的 `index.json` 协议，供 `web/` 静态浏览页与「理堂」扩展模块对接。
 
 ---
 
@@ -50,17 +50,17 @@
   "schemaVersion": 1,
   "generatedAt": "2026-12-28T05:15:00Z",
   "repo": {
-    "id": "openxam-usst",
-    "name": "OpenXam-USST 上理复习资料库",
+    "id": "usst-icicles",
+    "name": "usst-icicles 上理课程资料库",
     "indexMirrors": [
-      "https://openxam.sawayaka516.top/index.json",
-      "https://raw.githubusercontent.com/extrisha/OpenXam-USST/index/index.json",
-      "https://gh-proxy.com/https://raw.githubusercontent.com/extrisha/OpenXam-USST/index/index.json"
+      "https://icicles.sawayaka516.top/index.json",
+      "https://raw.githubusercontent.com/extrisha/usst-icicles/index/index.json",
+      "https://gh-proxy.com/https://raw.githubusercontent.com/extrisha/usst-icicles/index/index.json"
     ],
     "fileBaseUrls": [
-      "https://openxam.sawayaka516.top/files/",
-      "https://raw.githubusercontent.com/extrisha/OpenXam-USST/main/courses/",
-      "https://gh-proxy.com/https://raw.githubusercontent.com/extrisha/OpenXam-USST/main/courses/"
+      "https://icicles.sawayaka516.top/files/",
+      "https://raw.githubusercontent.com/extrisha/usst-icicles/main/courses/",
+      "https://gh-proxy.com/https://raw.githubusercontent.com/extrisha/usst-icicles/main/courses/"
     ]
   },
   "stats": {

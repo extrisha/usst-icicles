@@ -1,41 +1,17 @@
 name: 投稿复习资料
-description: 不会 Git 也没关系，通过表单提交课程试卷、课件、速查表或复习攻略
+description: 不会 Git 也没关系，通过表单提交课程试卷、课件、速查资料或课程攻略
 title: "[投稿] <课程名> - <资料简述>"
 labels: ["contribution"]
 body:
   - type: markdown
     attributes:
       value: |
-        感谢分享！请尽量填写完整课程信息，方便维护者核验并归档到对应课程目录（也能让理堂自动匹配到课表）。
-  - type: dropdown
-    id: category
-    attributes:
-      label: 所属分类 / 开课学院
-      options:
-        - 公共基础
-        - 光电信息与计算机工程学院
-        - 能源与动力工程学院
-        - 管理学院
-        - 机械工程学院
-        - 材料与化学学院
-        - 环境与建筑学院
-        - 健康科学与工程学院
-        - 理学院
-        - 外语学院
-        - 马克思主义学院
-        - 体育教学部
-        - 中英国际学院
-        - 中德国际学院
-        - 卓越工程师学院
-        - 创新创业学院
-        - 出版学院
-    validations:
-      required: true
+        感谢分享！请填写课程名与资料信息，维护者核验后会按仓库规范归档入库。
   - type: input
     id: course_name
     attributes:
       label: 课程名称
-      placeholder: 例如：概率论与数理统计B / 数据结构
+      placeholder: 例如：概率论与数理统计B / 高等数学A(1) / 数据结构
     validations:
       required: true
   - type: dropdown
@@ -43,24 +19,24 @@ body:
     attributes:
       label: 资料类型
       options:
-        - 试卷（往年真题 / 回忆版 / 样卷）
-        - 课件（课程重点 PPT / 讲义）
-        - 资料（考前速查 / 公式表 / 笔记 / 答案解析）
-        - 课程攻略（考试形式 / 题型分值 / 复习建议）
+        - 试卷（真题 / 回忆版 / 模拟，含对应答案）
+        - 课件（课程 PPT / 讲义）
+        - 资料（考前速查 / 公式表 / 笔记 / 习题解答）
+        - 课程攻略（补充到课程 README.md）
     validations:
       required: true
   - type: input
     id: term
     attributes:
-      label: 对应学年学期（可选）
-      placeholder: 例如：2025秋 / 2024春
+      label: 对应时间与阶段（选填）
+      placeholder: 例如：2026秋-期末-模拟 / 2025春-短-期末-真题 / 未知
     validations:
       required: false
   - type: textarea
     id: content
     attributes:
       label: 资料附件、网盘链接或直接粘贴文字内容
-      description: 可直接把 PDF/图片/压缩包拖到下方文本框上传，或贴出分享链接 / Markdown 笔记正文。
+      description: 可直接把 PDF/图片/压缩包拖到下方文本框上传，或贴出分享链接 / Markdown 正文。
     validations:
       required: true
   - type: input

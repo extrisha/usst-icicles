@@ -20,46 +20,20 @@
     "https://gh-proxy.com/https://raw.githubusercontent.com/extrisha/OpenXam-USST/main/courses/"
   ],
   "maxRepoFileBytes": 15728640,
-  "allowedCategories": [
-    "公共基础",
-    "光电信息与计算机工程学院",
-    "能源与动力工程学院",
-    "管理学院",
-    "机械工程学院",
-    "材料与化学学院",
-    "环境与建筑学院",
-    "健康科学与工程学院",
-    "理学院",
-    "外语学院",
-    "马克思主义学院",
-    "体育教学部",
-    "中英国际学院",
-    "中德国际学院",
-    "卓越工程师学院",
-    "创新创业学院",
-    "出版学院"
-  ],
-  "colleges": [
-    "光电信息与计算机工程学院",
-    "能源与动力工程学院",
-    "管理学院",
-    "机械工程学院",
-    "材料与化学学院",
-    "环境与建筑学院",
-    "健康科学与工程学院",
-    "理学院",
-    "外语学院",
-    "马克思主义学院",
-    "体育教学部",
-    "中英国际学院",
-    "中德国际学院",
-    "卓越工程师学院",
-    "创新创业学院",
-    "出版学院"
-  ],
+  "rules": {
+    "courseLayout": "courses/<课程名>/(试卷|课件|资料)",
+    "requiredCourseSubdirs": ["试卷", "课件", "资料"],
+    "requireCourseReadme": true,
+    "termPattern": "(?:20\\d{2}(?:春(?:-短)?|秋(?:-短)?|未知)|未知)",
+    "paperStages": ["期中", "期末", "通用"],
+    "paperTypes": ["真题", "回忆版", "模拟"],
+    "paperNamingPattern": "^((?:20\\d{2}(?:春(?:-短)?|秋(?:-短)?|未知)|未知))-(期中|期末|通用)-(真题|回忆版|模拟)(?:-([^/]+))?$",
+    "slidesNamingPattern": "^((?:20\\d{2}(?:春(?:-短)?|秋(?:-短)?|未知)|未知))(?:-([^/]+))?$"
+  },
   "licenses": {
     "code": "MIT",
     "originalContent": "CC-BY-NC-SA-4.0",
     "communityArchive": "all-rights-reserved-by-author"
-  }
+  },
+  "extraContributors": []
 }

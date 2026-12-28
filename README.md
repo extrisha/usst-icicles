@@ -59,9 +59,8 @@
 
 选一种顺手的方式即可，**单文件上限 15 MB**（更大的合集请在表单里直接贴链接）：
 
-1. **不会 Git（30 秒搞定，最推荐）** 👉 [**点此填写投稿表单**](https://github.com/extrisha/usst-icicles/issues/new?template=submit_material.yml)  
-   填一下课程名、把文件拖进文本框（或贴网盘链接）、写上你想留的昵称或 `@GitHubID`，点提交就行，其余交给我们整理。
-2. **会用 Git / AI 编程工具（直接提 PR）** 👉 展开下方折叠栏，30 秒看清规则或直接复制提示词让 AI 帮你干完。
+1. **Issue** 👉 [**点此填写投稿表单**](https://github.com/extrisha/usst-icicles/issues/new?template=submit_material.yml)
+2. **PR** 👉 展开下方折叠栏，30 秒看清规则或直接复制提示词让 AI 帮你干完。
 
 <details>
 <summary><b>展开：PR 目录规范、留名方式与一键 AI 提示词</b></summary>
